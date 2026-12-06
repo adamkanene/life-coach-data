@@ -91,7 +91,30 @@
    "kcal_estimated_activities": 0,
    "generated_at": "2026-11-29T14:29:36+00:00",
    "text": "💪 Welcome to Adam's Weekly Workout Summary!\nWeek 4 of 8 · Nov 22–28\n\n✅ Workouts: 3 of 4\n🔥 Best lift: Bench 205 × 3\n⚡ Calories burned: 747\n🥩 Avg protein: no food logged this week\n⏳ 4 weeks until max-out day\n\nSee you next week 🫡\n\n— Delivered by Claude"
+  },
+  "2026-11-29": {
+   "week_start": "2026-11-29",
+   "week_end": "2026-12-05",
+   "week": 5,
+   "weeks_total": 8,
+   "workouts": 1,
+   "best_lift": {
+    "exercise": "squat",
+    "weight_lb": 305,
+    "reps": 1,
+    "sets": 1,
+    "pct_of_max": 107
+   },
+   "avg_protein_g": null,
+   "protein_goal_g": 160,
+   "protein_days_logged": 0,
+   "weeks_until_max": 3,
+   "kcal_burned": 343,
+   "strava_activities": 1,
+   "kcal_estimated_activities": 0,
+   "generated_at": "2026-12-06T14:38:39+00:00",
+   "text": "💪 Welcome to Adam's Weekly Workout Summary!\nWeek 5 of 8 · Nov 29–Dec 5\n\n✅ Workouts: 1 of 4\n🔥 Best lift: Squat 305 × 1\n⚡ Calories burned: 343\n🥩 Avg protein: no food logged this week\n⏳ 3 weeks until max-out day\n\nSee you next week 🫡\n\n— Delivered by Claude"
   }
  },
- "latest_week_start": "2026-11-22"
+ "latest_week_start": "2026-11-29"
 }
