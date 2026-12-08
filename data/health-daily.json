@@ -1178,5 +1178,25 @@
     ],
     "resting_hr": null,
     "hrv": null
+  },
+  {
+    "date": "2026-12-07",
+    "sleep_hours": null,
+    "sleep_quality": null,
+    "active_kcal": null,
+    "resting_kcal": null,
+    "steps": null,
+    "workouts": [
+      {
+        "type": "WeightTraining",
+        "minutes": 45,
+        "kcal": 256,
+        "distance_km": null,
+        "avg_hr": 113,
+        "strava_id": 21266917076
+      }
+    ],
+    "resting_hr": null,
+    "hrv": null
   }
 ]
