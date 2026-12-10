@@ -1,0 +1,3651 @@
+{
+ "_about": "Squatober workouts (Seasons 10-12) transcribed from the daily posts by @sorinex_squatober and @penandpaperstrengthapp. % = percent of the training max for that lift; front squat % is of the back squat max. lift-program.json's block_template picks from these by id. Left out as themes, not fixed workouts: 70's Big, Never Miss a Monday, rest weekends.",
+ "workouts": {
+  "countdown": {
+   "name": "The Countdown",
+   "source": "Season 10 (2024), Day 7",
+   "category": "heavy",
+   "focus": "5-4-3-2-1 countdown to 92% on squat and bench",
+   "warmup": "Get loose; light KB swings 3x10.",
+   "main": [
+    {
+     "name": "Back squat — Countdown",
+     "lift": "squat",
+     "rows": [
+      {
+       "sets": 1,
+       "reps": 5,
+       "pct": 65
+      },
+      {
+       "sets": 1,
+       "reps": 4,
+       "pct": 75
+      },
+      {
+       "sets": 1,
+       "reps": 3,
+       "pct": 80
+      },
+      {
+       "sets": 1,
+       "reps": 2,
+       "pct": 87
+      },
+      {
+       "sets": 1,
+       "reps": 1,
+       "pct": 92
+      }
+     ],
+     "rest": "2 min"
+    },
+    {
+     "name": "Bench press — Countdown",
+     "lift": "bench",
+     "rows": [
+      {
+       "sets": 1,
+       "reps": 5,
+       "pct": 65
+      },
+      {
+       "sets": 1,
+       "reps": 4,
+       "pct": 75
+      },
+      {
+       "sets": 1,
+       "reps": 3,
+       "pct": 80
+      },
+      {
+       "sets": 1,
+       "reps": 2,
+       "pct": 87
+      },
+      {
+       "sets": 1,
+       "reps": 1,
+       "pct": 92
+      }
+     ],
+     "rest": "2–2.5 min",
+     "note": "Superset with one-arm DB row 5x5."
+    }
+   ],
+   "accessories": [
+    {
+     "name": "One-arm DB row (superset with bench)",
+     "scheme": "5 x 5"
+    }
+   ],
+   "finisher": [
+    {
+     "name": "Close-grip bench press",
+     "scheme": "100 total reps @33% of bench max ({bench:33}), as few sets as possible"
+    }
+   ]
+  },
+  "deep_end_diving": {
+   "name": "Deep End Diving",
+   "source": "Season 12 (2026), Day 1",
+   "category": "heavy",
+   "focus": "Three 5s, three 3s, three singles to 87%",
+   "warmup": "Trunk twists and crack the knuckles.",
+   "main": [
+    {
+     "name": "Back squat",
+     "lift": "squat",
+     "rows": [
+      {
+       "sets": 1,
+       "reps": 5,
+       "pct": 60,
+       "label": "5s"
+      },
+      {
+       "sets": 1,
+       "reps": 5,
+       "pct": 65,
+       "label": "5s"
+      },
+      {
+       "sets": 1,
+       "reps": 5,
+       "pct": 70,
+       "label": "5s"
+      },
+      {
+       "sets": 1,
+       "reps": 3,
+       "pct": 73,
+       "label": "3s"
+      },
+      {
+       "sets": 1,
+       "reps": 3,
+       "pct": 75,
+       "label": "3s"
+      },
+      {
+       "sets": 1,
+       "reps": 3,
+       "pct": 78,
+       "label": "3s"
+      },
+      {
+       "sets": 1,
+       "reps": 1,
+       "pct": 82,
+       "label": "Singles"
+      },
+      {
+       "sets": 1,
+       "reps": 1,
+       "pct": 85,
+       "label": "Singles"
+      },
+      {
+       "sets": 1,
+       "reps": 1,
+       "pct": 87,
+       "label": "Singles"
+      }
+     ],
+     "rest": "2 min",
+     "note": "Brace your core and stick to the rest times."
+    },
+    {
+     "name": "Bench press",
+     "lift": "bench",
+     "rows": [
+      {
+       "sets": 1,
+       "reps": 3,
+       "pct": 70
+      },
+      {
+       "sets": 1,
+       "reps": 3,
+       "pct": 75
+      },
+      {
+       "sets": 1,
+       "reps": 3,
+       "pct": 80
+      },
+      {
+       "sets": 1,
+       "reps": 3,
+       "pct": 80
+      },
+      {
+       "sets": 1,
+       "reps": 3,
+       "pct": 80
+      }
+     ],
+     "rest": "90 s"
+    },
+    {
+     "name": "Deadlift",
+     "lift": "deadlift",
+     "rows": [
+      {
+       "sets": 4,
+       "reps": 3,
+       "pct": 75
+      }
+     ],
+     "rest": "90 s",
+     "note": "No bouncing the bar off the floor."
+    }
+   ],
+   "accessories": [],
+   "finisher": [
+    {
+     "name": "\"Scary Arms\" tri-set: dips / BB curl / plate pinch hold",
+     "scheme": "3 x 8-12 / 3 x 15 / 3 x 20 s, rest 90 s"
+    }
+   ]
+  },
+  "move_weights_with_intent": {
+   "name": "Move Weights with INTENT",
+   "source": "Season 11 (2025), Day 27",
+   "category": "heavy",
+   "focus": "Ramp to singles at 85, 88 and 90%",
+   "warmup": "KB swings with intent 4x10, rest 60 s.",
+   "main": [
+    {
+     "name": "Back squat",
+     "lift": "squat",
+     "rows": [
+      {
+       "sets": 1,
+       "reps": 5,
+       "pct": 60
+      },
+      {
+       "sets": 1,
+       "reps": 3,
+       "pct": 70
+      },
+      {
+       "sets": 1,
+       "reps": 2,
+       "pct": 80
+      },
+      {
+       "sets": 1,
+       "reps": 1,
+       "pct": 85,
+       "label": "Singles"
+      },
+      {
+       "sets": 1,
+       "reps": 1,
+       "pct": 88,
+       "label": "Singles"
+      },
+      {
+       "sets": 1,
+       "reps": 1,
+       "pct": 90,
+       "label": "Singles"
+      }
+     ],
+     "rest": "2.5 min"
+    },
+    {
+     "name": "Bench press",
+     "lift": "bench",
+     "rows": [
+      {
+       "sets": 1,
+       "reps": 3,
+       "pct": 70
+      },
+      {
+       "sets": 1,
+       "reps": 3,
+       "pct": 80
+      },
+      {
+       "sets": 1,
+       "reps": 3,
+       "pct": 82
+      },
+      {
+       "sets": 1,
+       "reps": 3,
+       "pct": 85
+      }
+     ],
+     "rest": "2.5 min"
+    }
+   ],
+   "accessories": [
+    {
+     "name": "BB bent-over row (heavy)",
+     "scheme": "3 x 5, rest 2 min"
+    }
+   ],
+   "finisher": [
+    {
+     "name": "EZ-bar or BB skullcrusher (heavy and hard)",
+     "scheme": "3 x 10, rest 2 min"
+    }
+   ]
+  },
+  "riding_waves": {
+   "name": "Riding Waves",
+   "source": "Season 12 (2026), Day 22",
+   "category": "heavy",
+   "focus": "Three waves, each one heavier, top single at 93%",
+   "warmup": "Crank up the heated seats and some hard-hitting tunes.",
+   "main": [
+    {
+     "name": "Back squat — Waves",
+     "lift": "squat",
+     "rows": [
+      {
+       "sets": 1,
+       "reps": 5,
+       "pct": 70,
+       "label": "Wave 1"
+      },
+      {
+       "sets": 1,
+       "reps": 4,
+       "pct": 75,
+       "label": "Wave 1"
+      },
+      {
+       "sets": 1,
+       "reps": 3,
+       "pct": 80,
+       "label": "Wave 1"
+      },
+      {
+       "sets": 1,
+       "reps": 4,
+       "pct": 77,
+       "label": "Wave 2"
+      },
+      {
+       "sets": 1,
+       "reps": 3,
+       "pct": 83,
+       "label": "Wave 2"
+      },
+      {
+       "sets": 1,
+       "reps": 2,
+       "pct": 88,
+       "label": "Wave 2"
+      },
+      {
+       "sets": 1,
+       "reps": 3,
+       "pct": 80,
+       "label": "Wave 3"
+      },
+      {
+       "sets": 1,
+       "reps": 2,
+       "pct": 88,
+       "label": "Wave 3"
+      },
+      {
+       "sets": 1,
+       "reps": 1,
+       "pct": 93,
+       "label": "Wave 3"
+      }
+     ],
+     "rest": "2 min (Wave 1) → 2.5 min (Wave 2) → 3 min (Wave 3)"
+    },
+    {
+     "name": "Bench press",
+     "lift": "bench",
+     "rows": [
+      {
+       "sets": 8,
+       "reps": 3,
+       "pct": 80
+      }
+     ],
+     "rest": "2 min"
+    }
+   ],
+   "accessories": [
+    {
+     "name": "BB RDL (medium)",
+     "scheme": "3 x 5, rest 2 min"
+    }
+   ],
+   "finisher": [
+    {
+     "name": "DB walking lunge (light)",
+     "scheme": "3 x 5 steps each leg, rest 2 min"
+    }
+   ]
+  },
+  "stairway_2025": {
+   "name": "The Stairway to Strongville (2025)",
+   "source": "Season 11 (2025), Day 17",
+   "category": "heavy",
+   "focus": "Doubles to 87%, then 2-3-4 reps at 90%",
+   "warmup": "Sips of caffeine, blast \"Mama, I'm Coming Home,\" kick the door down.",
+   "main": [
+    {
+     "name": "Back squat — Stairway",
+     "lift": "squat",
+     "rows": [
+      {
+       "sets": 1,
+       "reps": 2,
+       "pct": 80,
+       "label": "Level 1 — complete it"
+      },
+      {
+       "sets": 1,
+       "reps": 2,
+       "pct": 85,
+       "label": "Level 1 — complete it"
+      },
+      {
+       "sets": 1,
+       "reps": 2,
+       "pct": 87,
+       "label": "Level 1 — complete it"
+      },
+      {
+       "sets": 1,
+       "reps": 2,
+       "pct": 90,
+       "label": "Level 2 — attempt it"
+      },
+      {
+       "sets": 1,
+       "reps": 3,
+       "pct": 90,
+       "label": "Level 2 — attempt it"
+      },
+      {
+       "sets": 1,
+       "reps": 4,
+       "pct": 90,
+       "label": "Level 2 — attempt it"
+      }
+     ],
+     "rest": "2.5 min (Level 1), 3 min (Level 2)"
+    }
+   ],
+   "accessories": [],
+   "finisher": [
+    {
+     "name": "Close-grip bench press",
+     "scheme": "10 x 10 @~40% of bench max ({bench:40}), rest 60 s"
+    }
+   ]
+  },
+  "temperature_check": {
+   "name": "Temperature Check",
+   "source": "Season 12 (2026), Day 8",
+   "category": "heavy",
+   "focus": "Ramp to a 100% single, bonus singles only if you're sure",
+   "warmup": "Bounce around; get mind, body and spirit on high alert.",
+   "main": [
+    {
+     "name": "Back squat",
+     "lift": "squat",
+     "rows": [
+      {
+       "sets": 1,
+       "reps": 5,
+       "pct": 65
+      },
+      {
+       "sets": 1,
+       "reps": 3,
+       "pct": 75
+      },
+      {
+       "sets": 1,
+       "reps": 1,
+       "pct": 85
+      },
+      {
+       "sets": 1,
+       "reps": 1,
+       "pct": 93
+      },
+      {
+       "sets": 1,
+       "reps": 1,
+       "pct": 100
+      },
+      {
+       "sets": 1,
+       "reps": 1,
+       "pct": 102.5,
+       "label": "Bonus — only if 100% sure"
+      },
+      {
+       "sets": 1,
+       "reps": 1,
+       "pct": 105,
+       "label": "Bonus — only if 100% sure"
+      }
+     ],
+     "rest": "2.5 min",
+     "note": "Bonus singles only if you're completely confident you'll make them. No misses."
+    },
+    {
+     "name": "Bench press",
+     "lift": "bench",
+     "rows": [
+      {
+       "sets": 1,
+       "reps": 5,
+       "pct": 67
+      },
+      {
+       "sets": 1,
+       "reps": 5,
+       "pct": 72
+      },
+      {
+       "sets": 1,
+       "reps": 5,
+       "pct": 75
+      },
+      {
+       "sets": 1,
+       "reps": 5,
+       "pct": 80
+      },
+      {
+       "sets": 1,
+       "reps": 5,
+       "pct": 82
+      }
+     ],
+     "rest": "2.5 min"
+    }
+   ],
+   "accessories": [
+    {
+     "name": "Slow strict chin-up",
+     "scheme": "4 x 3-5, rest 2 min"
+    }
+   ],
+   "finisher": [
+    {
+     "name": "KB swings",
+     "scheme": "5 x 10, rest 60 s"
+    }
+   ]
+  },
+  "dress_rehearsal": {
+   "name": "The Dress Rehearsal",
+   "source": "Season 10 (2024), Day 25",
+   "category": "heavy",
+   "focus": "Three descending pyramids, last single at 95%",
+   "warmup": "Caffeinate, crack the knuckles, chili temp on lava level.",
+   "main": [
+    {
+     "name": "Back squat — Dress Rehearsal",
+     "lift": "squat",
+     "rows": [
+      {
+       "sets": 1,
+       "reps": 5,
+       "pct": 60,
+       "label": "1st skit"
+      },
+      {
+       "sets": 1,
+       "reps": 4,
+       "pct": 70,
+       "label": "1st skit"
+      },
+      {
+       "sets": 1,
+       "reps": 3,
+       "pct": 80,
+       "label": "1st skit"
+      },
+      {
+       "sets": 1,
+       "reps": 2,
+       "pct": 85,
+       "label": "1st skit"
+      },
+      {
+       "sets": 1,
+       "reps": 1,
+       "pct": 90,
+       "label": "1st skit"
+      },
+      {
+       "sets": 1,
+       "reps": 3,
+       "pct": 82,
+       "label": "2nd skit"
+      },
+      {
+       "sets": 1,
+       "reps": 2,
+       "pct": 88,
+       "label": "2nd skit"
+      },
+      {
+       "sets": 1,
+       "reps": 1,
+       "pct": 93,
+       "label": "2nd skit"
+      },
+      {
+       "sets": 1,
+       "reps": 2,
+       "pct": 90,
+       "label": "3rd skit"
+      },
+      {
+       "sets": 1,
+       "reps": 1,
+       "pct": 95,
+       "label": "3rd skit"
+      }
+     ],
+     "rest": "2.5–3.5 min"
+    },
+    {
+     "name": "Bench press",
+     "lift": "bench",
+     "rows": [
+      {
+       "sets": 5,
+       "reps": 5,
+       "pct": 70
+      }
+     ],
+     "rest": "2 min"
+    }
+   ],
+   "accessories": [
+    {
+     "name": "Slow strict chin-up (full ROM)",
+     "scheme": "4 x 3-6, rest 2 min"
+    }
+   ],
+   "finisher": [
+    {
+     "name": "Superset: close-grip bench press / BB biceps curl",
+     "scheme": "4 x 10 / 4 x 10, rest 90 s"
+    }
+   ]
+  },
+  "stairway_2026": {
+   "name": "The Stairway to Strongville (2026)",
+   "source": "Season 12 (2026), Day 26",
+   "category": "heavy",
+   "focus": "Crush a single on each step: 88 → 90 → 92.5 → 95%, then stop",
+   "warmup": "Crank up that song.",
+   "main": [
+    {
+     "name": "Back squat — Stairway",
+     "lift": "squat",
+     "rows": [
+      {
+       "sets": 1,
+       "reps": 5,
+       "pct": 50,
+       "label": "Warm-up"
+      },
+      {
+       "sets": 1,
+       "reps": 3,
+       "pct": 65,
+       "label": "Warm-up"
+      },
+      {
+       "sets": 1,
+       "reps": 2,
+       "pct": 75,
+       "label": "Warm-up"
+      },
+      {
+       "sets": 1,
+       "reps": 1,
+       "pct": 82.5,
+       "label": "Warm-up"
+      },
+      {
+       "sets": 1,
+       "reps": 1,
+       "pct": 88,
+       "label": "Steps"
+      },
+      {
+       "sets": 1,
+       "reps": 1,
+       "pct": 90,
+       "label": "Steps"
+      },
+      {
+       "sets": 1,
+       "reps": 1,
+       "pct": 92.5,
+       "label": "Steps"
+      },
+      {
+       "sets": 1,
+       "reps": 1,
+       "pct": 95,
+       "label": "Steps"
+      }
+     ],
+     "rest": "90 s (warm-up), 2.5 min (steps)",
+     "note": "95% is the end. Stop there."
+    },
+    {
+     "name": "Bench press",
+     "lift": "bench",
+     "rows": [
+      {
+       "sets": 5,
+       "reps": 2,
+       "pct": 85
+      }
+     ],
+     "rest": "2 min"
+    }
+   ],
+   "accessories": [
+    {
+     "name": "Superset: slow strict chin-up / heavy DB RDL",
+     "scheme": "4 x 3-5 / 4 x 5, rest 2 min"
+    }
+   ],
+   "finisher": [
+    {
+     "name": "Close-grip bench press",
+     "scheme": "5 x 5 @60-70% of bench max (~{bench:65}), rest 90 s"
+    }
+   ]
+  },
+  "seesaw_2024": {
+   "name": "The SeeSaw (2024)",
+   "source": "Season 10 (2024), Day 2",
+   "category": "alternating",
+   "focus": "Ride the SeeSaw: 10s and 5s from 50 to 70%",
+   "warmup": "Caffeinate and crack the knuckles.",
+   "main": [
+    {
+     "name": "Back squat — SeeSaw",
+     "lift": "squat",
+     "rows": [
+      {
+       "sets": 1,
+       "reps": 10,
+       "pct": 50
+      },
+      {
+       "sets": 1,
+       "reps": 5,
+       "pct": 65
+      },
+      {
+       "sets": 1,
+       "reps": 10,
+       "pct": 55
+      },
+      {
+       "sets": 1,
+       "reps": 5,
+       "pct": 70
+      },
+      {
+       "sets": 1,
+       "reps": 10,
+       "pct": 60
+      }
+     ],
+     "rest": "2 min"
+    },
+    {
+     "name": "Bench press",
+     "lift": "bench",
+     "rows": [
+      {
+       "sets": 5,
+       "reps": 8,
+       "pct": 67
+      }
+     ],
+     "rest": "2.5 min",
+     "note": "Superset with DB rear lateral 5x15."
+    }
+   ],
+   "accessories": [
+    {
+     "name": "DB rear lateral (superset with bench)",
+     "scheme": "5 x 15"
+    },
+    {
+     "name": "EZ-bar or BB skullcrusher",
+     "scheme": "5 x 15, rest 90 s"
+    }
+   ],
+   "finisher": [
+    {
+     "name": "KB swings",
+     "scheme": "10 x 10, rest 60 s"
+    }
+   ]
+  },
+  "seesaw_2025": {
+   "name": "The SeeSaw (2025)",
+   "source": "Season 11 (2025), Day 10",
+   "category": "alternating",
+   "focus": "Alternating triples and singles up to 95%, then front squat SeeSaw",
+   "warmup": "Crank up \"Mr. Tinkertrain\" and listen as many times as needed.",
+   "main": [
+    {
+     "name": "Back squat — SeeSaw",
+     "lift": "squat",
+     "rows": [
+      {
+       "sets": 1,
+       "reps": 3,
+       "pct": 70
+      },
+      {
+       "sets": 1,
+       "reps": 1,
+       "pct": 85
+      },
+      {
+       "sets": 1,
+       "reps": 3,
+       "pct": 75
+      },
+      {
+       "sets": 1,
+       "reps": 1,
+       "pct": 90
+      },
+      {
+       "sets": 1,
+       "reps": 3,
+       "pct": 80
+      },
+      {
+       "sets": 1,
+       "reps": 1,
+       "pct": 95
+      }
+     ],
+     "rest": "2.5 min"
+    },
+    {
+     "name": "Front squat — SeeSaw",
+     "lift": "squat",
+     "rows": [
+      {
+       "sets": 1,
+       "reps": 4,
+       "pct": 55
+      },
+      {
+       "sets": 1,
+       "reps": 2,
+       "pct": 65
+      },
+      {
+       "sets": 1,
+       "reps": 4,
+       "pct": 60
+      },
+      {
+       "sets": 1,
+       "reps": 2,
+       "pct": 68
+      }
+     ],
+     "rest": "2 min",
+     "note": "% of back squat max."
+    }
+   ],
+   "accessories": [],
+   "finisher": [
+    {
+     "name": "No finisher",
+     "scheme": "\"Go jog a mile!! Just kidding\""
+    }
+   ]
+  },
+  "seesaw_2026": {
+   "name": "The SeeSaw (2026)",
+   "source": "Season 12 (2026), Day 12",
+   "category": "alternating",
+   "focus": "4s and 2s up to 90% on squat and bench",
+   "warmup": "Crank up your favorite song and get your chili HOT.",
+   "main": [
+    {
+     "name": "Back squat — SeeSaw",
+     "lift": "squat",
+     "rows": [
+      {
+       "sets": 1,
+       "reps": 4,
+       "pct": 68
+      },
+      {
+       "sets": 1,
+       "reps": 2,
+       "pct": 80
+      },
+      {
+       "sets": 1,
+       "reps": 4,
+       "pct": 73
+      },
+      {
+       "sets": 1,
+       "reps": 2,
+       "pct": 85
+      },
+      {
+       "sets": 1,
+       "reps": 4,
+       "pct": 78
+      },
+      {
+       "sets": 1,
+       "reps": 2,
+       "pct": 90
+      },
+      {
+       "sets": 1,
+       "reps": 4,
+       "pct": 80
+      }
+     ],
+     "rest": "2.5 min"
+    },
+    {
+     "name": "Bench press — SeeSaw",
+     "lift": "bench",
+     "rows": [
+      {
+       "sets": 1,
+       "reps": 4,
+       "pct": 68
+      },
+      {
+       "sets": 1,
+       "reps": 2,
+       "pct": 80
+      },
+      {
+       "sets": 1,
+       "reps": 4,
+       "pct": 73
+      },
+      {
+       "sets": 1,
+       "reps": 2,
+       "pct": 85
+      },
+      {
+       "sets": 1,
+       "reps": 4,
+       "pct": 78
+      },
+      {
+       "sets": 1,
+       "reps": 2,
+       "pct": 90
+      },
+      {
+       "sets": 1,
+       "reps": 4,
+       "pct": 80
+      }
+     ],
+     "rest": "2.5 min"
+    }
+   ],
+   "accessories": [],
+   "finisher": [
+    {
+     "name": "Tri-set: skullcrusher / DB shrug / plate pinch hold",
+     "scheme": "5 x 10 / 5 x 20 / 5 x 20 s, rest 90 s"
+    }
+   ]
+  },
+  "merry_go_round": {
+   "name": "Recess Has Been Extended",
+   "source": "Season 11 (2025), Day 23",
+   "category": "alternating",
+   "focus": "The Merry-go-Round: alternating 5s and 2s up to 90%",
+   "warmup": "Superset light KB swings 3x10 + bodyweight Bulgarian split squat 3x5, rest 90 s.",
+   "main": [
+    {
+     "name": "Back squat — Merry-go-Round",
+     "lift": "squat",
+     "rows": [
+      {
+       "sets": 1,
+       "reps": 5,
+       "pct": 65
+      },
+      {
+       "sets": 1,
+       "reps": 2,
+       "pct": 80
+      },
+      {
+       "sets": 1,
+       "reps": 5,
+       "pct": 70
+      },
+      {
+       "sets": 1,
+       "reps": 2,
+       "pct": 85
+      },
+      {
+       "sets": 1,
+       "reps": 5,
+       "pct": 75
+      },
+      {
+       "sets": 1,
+       "reps": 2,
+       "pct": 87
+      },
+      {
+       "sets": 1,
+       "reps": 5,
+       "pct": 80
+      },
+      {
+       "sets": 1,
+       "reps": 2,
+       "pct": 90
+      }
+     ],
+     "rest": "90 s → 3 min, growing as it gets heavier",
+     "note": "Rest 90 s after sets 1-2, 2 min after 3-4, 2.5 min after 5-6, 3 min after 7."
+    }
+   ],
+   "accessories": [],
+   "finisher": [
+    {
+     "name": "Slow strict pull-up EMOM",
+     "scheme": "2 reps every minute on the minute for 12 minutes"
+    }
+   ]
+  },
+  "make_up_your_mind": {
+   "name": "Damn! Make Up Your Mind",
+   "source": "Season 12 (2026), Day 6",
+   "category": "alternating",
+   "focus": "Alternate front and back squat doubles, then press and pull-ups",
+   "warmup": "Jump rope 20 s on / 20 s off for 3-4 minutes.",
+   "main": [
+    {
+     "name": "Front squat",
+     "lift": "squat",
+     "rows": [
+      {
+       "sets": 1,
+       "reps": 2,
+       "pct": 40
+      },
+      {
+       "sets": 1,
+       "reps": 2,
+       "pct": 50
+      },
+      {
+       "sets": 1,
+       "reps": 2,
+       "pct": 60
+      }
+     ],
+     "rest": "2 min",
+     "note": "Alternate with the back squat sets: front 40 → back 60 → front 50 → back 70 → front 60 → back 80. % of back squat max."
+    },
+    {
+     "name": "Back squat",
+     "lift": "squat",
+     "rows": [
+      {
+       "sets": 1,
+       "reps": 2,
+       "pct": 60
+      },
+      {
+       "sets": 1,
+       "reps": 2,
+       "pct": 70
+      },
+      {
+       "sets": 1,
+       "reps": 2,
+       "pct": 80
+      }
+     ],
+     "rest": "2 min"
+    },
+    {
+     "name": "Standing BB overhead press",
+     "lift": "ohp",
+     "rows": [
+      {
+       "sets": 3,
+       "reps": 5,
+       "pct": null
+      }
+     ],
+     "rest": "75 s",
+     "note": "Alternate with slow strict pull-ups: x2-3, x3-4, x3-5."
+    }
+   ],
+   "accessories": [
+    {
+     "name": "Slow strict pull-up (alternating with press)",
+     "scheme": "x2-3, x3-4, x3-5"
+    }
+   ],
+   "finisher": [
+    {
+     "name": "Superset: DB shrug / plate pinch hold",
+     "scheme": "5 x 10 / 5 x 20 s, rest 60 s"
+    }
+   ]
+  },
+  "pressure_cooker_2024a": {
+   "name": "The Pressure Cooker (sets of 3)",
+   "source": "Season 10 (2024), Day 21",
+   "category": "timed",
+   "focus": "Max sets of 3 at 75% in 10 minutes, squat and bench",
+   "warmup": "Spike the chili temp.",
+   "main": [
+    {
+     "name": "Back squat — Pressure Cooker",
+     "lift": "squat",
+     "rows": [
+      {
+       "sets": 1,
+       "reps": 3,
+       "pct": 55,
+       "label": "Warm-up"
+      },
+      {
+       "sets": 1,
+       "reps": 3,
+       "pct": 67,
+       "label": "Warm-up"
+      },
+      {
+       "sets": "Max in 10 min",
+       "reps": 3,
+       "pct": 75,
+       "label": "Test"
+      }
+     ],
+     "rest": "as needed",
+     "note": "As many sets of 3 @75% as you can in 10 minutes.",
+     "record": "Sets completed"
+    },
+    {
+     "name": "Bench press — Pressure Cooker",
+     "lift": "bench",
+     "rows": [
+      {
+       "sets": 1,
+       "reps": 3,
+       "pct": 55,
+       "label": "Warm-up"
+      },
+      {
+       "sets": 1,
+       "reps": 3,
+       "pct": 67,
+       "label": "Warm-up"
+      },
+      {
+       "sets": "Max in 10 min",
+       "reps": 3,
+       "pct": 75,
+       "label": "Test"
+      }
+     ],
+     "rest": "as needed",
+     "note": "Same format: sets of 3 @75% for 10 minutes.",
+     "record": "Sets completed"
+    }
+   ],
+   "accessories": [
+    {
+     "name": "Slow strict chin-up (add resistance if needed)",
+     "scheme": "5 x 3-6, rest 2 min"
+    }
+   ],
+   "finisher": [
+    {
+     "name": "Tri-set: triceps pushdown / heavy DB shrug / close-grip push-up",
+     "scheme": "4 x 20 / 4 x 10 / 4 x 10, rest 2 min"
+    }
+   ]
+  },
+  "pressure_cooker_2024b": {
+   "name": "The Pressure Cooker, Round 2",
+   "source": "Season 10 (2024), Day 23",
+   "category": "timed",
+   "focus": "Max sets of 2 at 80% in 10 minutes, squat and bench — beat round 1",
+   "warmup": "Build-up squat sets below.",
+   "main": [
+    {
+     "name": "Back squat — Pressure Cooker",
+     "lift": "squat",
+     "rows": [
+      {
+       "sets": 1,
+       "reps": 3,
+       "pct": 65,
+       "label": "Warm-up"
+      },
+      {
+       "sets": 1,
+       "reps": 3,
+       "pct": 75,
+       "label": "Warm-up"
+      },
+      {
+       "sets": "Max in 10 min",
+       "reps": 2,
+       "pct": 80,
+       "label": "Test"
+      }
+     ],
+     "rest": "as needed",
+     "note": "As many sets of 2 @80% as you can in 10 minutes.",
+     "record": "Sets completed"
+    },
+    {
+     "name": "Bench press — Pressure Cooker",
+     "lift": "bench",
+     "rows": [
+      {
+       "sets": 1,
+       "reps": 3,
+       "pct": 65,
+       "label": "Warm-up"
+      },
+      {
+       "sets": 1,
+       "reps": 3,
+       "pct": 75,
+       "label": "Warm-up"
+      },
+      {
+       "sets": "Max in 10 min",
+       "reps": 2,
+       "pct": 80,
+       "label": "Test"
+      }
+     ],
+     "rest": "as needed",
+     "note": "Same format: sets of 2 @80% for 10 minutes.",
+     "record": "Sets completed"
+    }
+   ],
+   "accessories": [
+    {
+     "name": "BB bent-over row",
+     "scheme": "5 x 5, rest 2 min"
+    }
+   ],
+   "finisher": [
+    {
+     "name": "Tri-set: DB lateral / skullcrusher / DB rear lateral",
+     "scheme": "4 x 15 each, rest 2 min"
+    }
+   ]
+  },
+  "pressure_cooker_2025": {
+   "name": "The Pressure Cooker (2025)",
+   "source": "Season 11 (2025), Day 7",
+   "category": "timed",
+   "focus": "Max sets of 2 at 80% in 10 minutes, then snatch-grip deadlifts",
+   "warmup": "Get loose, get excited, chili needs to be HOT.",
+   "main": [
+    {
+     "name": "Back squat — Pressure Cooker",
+     "lift": "squat",
+     "rows": [
+      {
+       "sets": 1,
+       "reps": 5,
+       "pct": 60,
+       "label": "Warm-up"
+      },
+      {
+       "sets": 1,
+       "reps": 3,
+       "pct": 70,
+       "label": "Warm-up"
+      },
+      {
+       "sets": 1,
+       "reps": 2,
+       "pct": 75,
+       "label": "Warm-up"
+      },
+      {
+       "sets": "Max in 10 min",
+       "reps": 2,
+       "pct": 80,
+       "label": "Test"
+      }
+     ],
+     "rest": "as needed",
+     "note": "As many sets of 2 @80% as you can in 10 minutes.",
+     "record": "Sets completed"
+    },
+    {
+     "name": "Snatch-grip deadlift",
+     "lift": "deadlift",
+     "rows": [
+      {
+       "sets": 5,
+       "reps": 5,
+       "pct": 55
+      }
+     ],
+     "rest": "2 min",
+     "note": "50-60% of regular deadlift max. No bouncing the bar off the floor.",
+     "log_as": "snatch-grip deadlift"
+    }
+   ],
+   "accessories": [],
+   "finisher": [
+    {
+     "name": "KB or DB suitcase / waiter carry",
+     "scheme": "6 x 30 yd, switch arms each set, rest 90 s"
+    }
+   ]
+  },
+  "rematch_2025": {
+   "name": "The Rematch (2025)",
+   "source": "Season 11 (2025), Day 15",
+   "category": "timed",
+   "focus": "Pressure Cooker part 2: max sets of 2 at 81.5% in 10 minutes",
+   "warmup": "Time to compete; chili is HOT.",
+   "main": [
+    {
+     "name": "Back squat — Rematch",
+     "lift": "squat",
+     "rows": [
+      {
+       "sets": 1,
+       "reps": 5,
+       "pct": 60,
+       "label": "Warm-up"
+      },
+      {
+       "sets": 1,
+       "reps": 3,
+       "pct": 70,
+       "label": "Warm-up"
+      },
+      {
+       "sets": 1,
+       "reps": 2,
+       "pct": 75,
+       "label": "Warm-up"
+      },
+      {
+       "sets": "Max in 10 min",
+       "reps": 2,
+       "pct": 81.5,
+       "label": "Test"
+      }
+     ],
+     "rest": "as needed",
+     "note": "As many sets of 2 @81.5% as you can in 10 minutes. Beat last week's Pressure Cooker.",
+     "record": "Sets completed"
+    }
+   ],
+   "accessories": [
+    {
+     "name": "Superset: BB RDL (light) / DB shrug (heavy)",
+     "scheme": "4 x 8 / 4 x 10, rest 2 min"
+    }
+   ],
+   "finisher": [
+    {
+     "name": "DB reverse lunge, 5 each leg",
+     "scheme": "As many sets as possible in 5 min, holding 5-15% of bodyweight per hand"
+    }
+   ]
+  },
+  "two_part_pressure_cooker": {
+   "name": "The Two Part Pressure Cooker",
+   "source": "Season 12 (2026), Day 16",
+   "category": "timed",
+   "focus": "5 min of doubles at 80%, then 5 min of singles at 85%",
+   "warmup": "Turn up the flame.",
+   "main": [
+    {
+     "name": "Back squat — Part 1",
+     "lift": "squat",
+     "rows": [
+      {
+       "sets": 1,
+       "reps": 3,
+       "pct": 60,
+       "label": "Warm-up"
+      },
+      {
+       "sets": 1,
+       "reps": 3,
+       "pct": 70,
+       "label": "Warm-up"
+      },
+      {
+       "sets": 1,
+       "reps": 1,
+       "pct": 75,
+       "label": "Warm-up"
+      },
+      {
+       "sets": "Max in 5 min",
+       "reps": 2,
+       "pct": 80,
+       "label": "Part 1"
+      }
+     ],
+     "rest": "as needed",
+     "note": "Clock starts when you begin the first descent. Rest 2 minutes after Part 1.",
+     "record": "Sets completed"
+    },
+    {
+     "name": "Back squat — Part 2",
+     "lift": "squat",
+     "rows": [
+      {
+       "sets": "Max in 5 min",
+       "reps": 1,
+       "pct": 85,
+       "label": "Part 2"
+      }
+     ],
+     "rest": "as needed",
+     "note": "As many singles @85% as you can in 5 minutes.",
+     "record": "Sets completed"
+    }
+   ],
+   "accessories": [],
+   "finisher": [
+    {
+     "name": "Close-grip bench press",
+     "scheme": "10 x 5 @60% of bench max ({bench:60}), rest 60 s"
+    }
+   ]
+  },
+  "rematch_2026": {
+   "name": "The Rematch (2026)",
+   "source": "Season 12 (2026), Day 19",
+   "category": "timed",
+   "focus": "The Two Part Pressure Cooker reversed: singles first, then doubles",
+   "warmup": "Do whatever you did last time, but add more hot sauce.",
+   "main": [
+    {
+     "name": "Back squat — Part 1",
+     "lift": "squat",
+     "rows": [
+      {
+       "sets": 1,
+       "reps": 3,
+       "pct": 65,
+       "label": "Warm-up"
+      },
+      {
+       "sets": 1,
+       "reps": 3,
+       "pct": 70,
+       "label": "Warm-up"
+      },
+      {
+       "sets": 1,
+       "reps": 1,
+       "pct": 80,
+       "label": "Warm-up"
+      },
+      {
+       "sets": "Max in 5 min",
+       "reps": 1,
+       "pct": 85,
+       "label": "Part 1"
+      }
+     ],
+     "rest": "as needed",
+     "note": "Rest 2 minutes after Part 1.",
+     "record": "Sets completed"
+    },
+    {
+     "name": "Back squat — Part 2",
+     "lift": "squat",
+     "rows": [
+      {
+       "sets": "Max in 5 min",
+       "reps": 2,
+       "pct": 80,
+       "label": "Part 2"
+      }
+     ],
+     "rest": "as needed",
+     "note": "Beat your combined total from the Two Part Pressure Cooker.",
+     "record": "Sets completed"
+    }
+   ],
+   "accessories": [],
+   "finisher": [
+    {
+     "name": "Slow tempo chin-up (3 s up, 3 s pause, 3 s down)",
+     "scheme": "8 x 2-3, rest 90 s"
+    }
+   ]
+  },
+  "for_those_about_to_squat": {
+   "name": "For Those About to SQUAT",
+   "source": "Season 10 (2024), Day 1",
+   "category": "volume",
+   "focus": "4-6-8-6-4 at 67%, then deadlifts",
+   "warmup": "5 jumping jacks, 3 claps, 1 big Ric Flair \"Woooo!\"",
+   "main": [
+    {
+     "name": "Back squat",
+     "lift": "squat",
+     "rows": [
+      {
+       "sets": 1,
+       "reps": 4,
+       "pct": 67
+      },
+      {
+       "sets": 1,
+       "reps": 6,
+       "pct": 67
+      },
+      {
+       "sets": 1,
+       "reps": 8,
+       "pct": 67
+      },
+      {
+       "sets": 1,
+       "reps": 6,
+       "pct": 67
+      },
+      {
+       "sets": 1,
+       "reps": 4,
+       "pct": 67
+      }
+     ],
+     "rest": "2 min"
+    },
+    {
+     "name": "Deadlift",
+     "lift": "deadlift",
+     "rows": [
+      {
+       "sets": 4,
+       "reps": 4,
+       "pct": 70
+      }
+     ],
+     "rest": "2 min"
+    }
+   ],
+   "accessories": [
+    {
+     "name": "Superset: slow strict chin-up / DB RDL",
+     "scheme": "4 x 2-4 / 4 x 5, rest 2 min"
+    },
+    {
+     "name": "One-arm DB row",
+     "scheme": "4 x 5, rest 90 s"
+    }
+   ],
+   "finisher": [
+    {
+     "name": "Superset: BB biceps curl / DB shrug",
+     "scheme": "4 x 15 / 4 x 15, rest 90 s"
+    }
+   ]
+  },
+  "double_coupon_day": {
+   "name": "Double Coupon Day",
+   "source": "Season 11 (2025), Day 13",
+   "category": "volume",
+   "focus": "Two sets at every step on squat, bench and deadlift",
+   "warmup": "Light-to-medium KB swings 4x10.",
+   "main": [
+    {
+     "name": "Back squat",
+     "lift": "squat",
+     "rows": [
+      {
+       "sets": 2,
+       "reps": 10,
+       "pct": 50
+      },
+      {
+       "sets": 2,
+       "reps": 7,
+       "pct": 65
+      },
+      {
+       "sets": 2,
+       "reps": 5,
+       "pct": 73
+      },
+      {
+       "sets": 2,
+       "reps": 3,
+       "pct": 80
+      }
+     ],
+     "rest": "2 min"
+    },
+    {
+     "name": "Bench press",
+     "lift": "bench",
+     "rows": [
+      {
+       "sets": 2,
+       "reps": 5,
+       "pct": 70
+      },
+      {
+       "sets": 2,
+       "reps": 5,
+       "pct": 75
+      },
+      {
+       "sets": 2,
+       "reps": 10,
+       "pct": 60
+      }
+     ],
+     "rest": "2 min"
+    },
+    {
+     "name": "Deadlift",
+     "lift": "deadlift",
+     "rows": [
+      {
+       "sets": 2,
+       "reps": 4,
+       "pct": 75
+      },
+      {
+       "sets": 2,
+       "reps": 2,
+       "pct": 85
+      }
+     ],
+     "rest": "2 min"
+    }
+   ],
+   "accessories": [],
+   "finisher": [
+    {
+     "name": "DB shrug",
+     "scheme": "5 x 20, rest 60 s"
+    }
+   ]
+  },
+  "double_coupon_strong": {
+   "name": "Double Coupon Strong",
+   "source": "Season 12 (2026), Day 14",
+   "category": "volume",
+   "focus": "Double bottom bounce on every rep",
+   "warmup": "Loosen up the lats and low back, then 3 sets of 3-5 chin-ups.",
+   "main": [
+    {
+     "name": "Double-bottom-bounce back squat",
+     "lift": "squat",
+     "rows": [
+      {
+       "sets": 1,
+       "reps": 3,
+       "pct": 60
+      },
+      {
+       "sets": 1,
+       "reps": 3,
+       "pct": 65
+      },
+      {
+       "sets": 1,
+       "reps": 3,
+       "pct": 70
+      },
+      {
+       "sets": 1,
+       "reps": 3,
+       "pct": 73
+      }
+     ],
+     "rest": "2.5 min",
+     "note": "Two small bounces at the bottom of each rep before standing up.",
+     "log_as": "bounce squat"
+    },
+    {
+     "name": "Double-bottom-bounce bench press",
+     "lift": "bench",
+     "rows": [
+      {
+       "sets": 1,
+       "reps": 2,
+       "pct": 65
+      },
+      {
+       "sets": 1,
+       "reps": 2,
+       "pct": 70
+      },
+      {
+       "sets": 1,
+       "reps": 2,
+       "pct": 75
+      },
+      {
+       "sets": 1,
+       "reps": 2,
+       "pct": 80
+      },
+      {
+       "sets": 1,
+       "reps": 2,
+       "pct": 80
+      }
+     ],
+     "rest": "2.5 min",
+     "log_as": "bounce bench"
+    }
+   ],
+   "accessories": [
+    {
+     "name": "BB double-bottom-bounce Bulgarian split squat (mild/medium)",
+     "scheme": "2 x 5 each leg, rest 2.5 min"
+    }
+   ],
+   "finisher": [
+    {
+     "name": "Double-bottom-bounce close-grip push-up",
+     "scheme": "5 x 8-10, rest as needed"
+    }
+   ]
+  },
+  "forgotten_reps": {
+   "name": "The Forgotten Reps",
+   "source": "Season 10 (2024), Day 18",
+   "category": "volume",
+   "focus": "Odd rep counts all session: 7s, 9s, 11s, 13s",
+   "warmup": "13 jumping jacks, 11 KB swings, 9 push-ups, 7 bodyweight squats.",
+   "main": [
+    {
+     "name": "Back squat",
+     "lift": "squat",
+     "rows": [
+      {
+       "sets": 1,
+       "reps": 7,
+       "pct": 60
+      },
+      {
+       "sets": 1,
+       "reps": 7,
+       "pct": 65
+      },
+      {
+       "sets": 1,
+       "reps": 7,
+       "pct": 70
+      },
+      {
+       "sets": 1,
+       "reps": 7,
+       "pct": 72
+      }
+     ],
+     "rest": "2.5 min"
+    },
+    {
+     "name": "Bench press",
+     "lift": "bench",
+     "rows": [
+      {
+       "sets": 1,
+       "reps": 9,
+       "pct": 55
+      },
+      {
+       "sets": 1,
+       "reps": 9,
+       "pct": 60
+      },
+      {
+       "sets": 1,
+       "reps": 9,
+       "pct": 65
+      },
+      {
+       "sets": 1,
+       "reps": 9,
+       "pct": 70
+      }
+     ],
+     "rest": "3 min",
+     "note": "Superset with BB bent-over row 4x9."
+    }
+   ],
+   "accessories": [
+    {
+     "name": "BB bent-over row (superset with bench)",
+     "scheme": "4 x 9"
+    },
+    {
+     "name": "Tri-set: DB rear lateral / DB reverse lunge / DB RDL",
+     "scheme": "3 x 11 / 3 x 11 each leg / 3 x 11, rest 2 min"
+    }
+   ],
+   "finisher": [
+    {
+     "name": "Superset: skullcrusher / BB biceps curl",
+     "scheme": "5 x 13 / 5 x 13, rest 90 s"
+    }
+   ]
+  },
+  "at_your_discretion": {
+   "name": "At Your Discretion",
+   "source": "Season 10 (2024), Day 11",
+   "category": "volume",
+   "focus": "Pick one option and split the total reps however you like",
+   "warmup": "At your discretion — just be warm and ready.",
+   "main": [
+    {
+     "name": "Back squat — pick ONE option",
+     "lift": "squat",
+     "rows": [
+      {
+       "sets": "Your call",
+       "reps": "33 total",
+       "pct": 70,
+       "label": "Option 1"
+      },
+      {
+       "sets": "Your call",
+       "reps": "26 total",
+       "pct": 75,
+       "label": "Option 2"
+      },
+      {
+       "sets": "Your call",
+       "reps": "21 total",
+       "pct": 80,
+       "label": "Option 3"
+      },
+      {
+       "sets": "Your call",
+       "reps": "15 total",
+       "pct": 85,
+       "label": "Option 4"
+      },
+      {
+       "sets": "Your call",
+       "reps": "10 total",
+       "pct": 90,
+       "label": "Option 5"
+      }
+     ],
+     "rest": "your call",
+     "note": "Comfortable / average / uncomfortable splits — Opt 1: 11x3, 5x5+1x8, 3x11. Opt 2: 5x4+1x6, 3x6+1x8, 2x8+1x10. Opt 3: 7x3, 4-4-4-4-5, 3x7. Opt 4: 5x3, 4-4-4-3, 3x5. Opt 5: 10x1, 5x2, 3-3-4."
+    }
+   ],
+   "accessories": [
+    {
+     "name": "Strict chin-up (add weight if you can)",
+     "scheme": "5 x 2-6, rest 2 min"
+    }
+   ],
+   "finisher": [
+    {
+     "name": "BB biceps curl",
+     "scheme": "50 reps, at your discretion"
+    }
+   ]
+  },
+  "bending_in_a_polo": {
+   "name": "Bending in a Polo",
+   "source": "Season 12 (2026), Day 2",
+   "category": "volume",
+   "focus": "4x8 at 62% — perfect deep bends",
+   "warmup": "5 jumping jacks, 5 push-ups; repeat as needed.",
+   "main": [
+    {
+     "name": "Back squat",
+     "lift": "squat",
+     "rows": [
+      {
+       "sets": 4,
+       "reps": 8,
+       "pct": 62
+      }
+     ],
+     "rest": "2 min",
+     "note": "Perfect deep bends."
+    }
+   ],
+   "accessories": [
+    {
+     "name": "Superset: seated DB shoulder press / slow strict chin-up",
+     "scheme": "4 x 10 / 4 x 3-5, rest 2 min"
+    },
+    {
+     "name": "Superset: DB Bulgarian split squat / DB RDL",
+     "scheme": "3 x 5 each leg / 3 x 5, rest 2 min"
+    }
+   ],
+   "finisher": [
+    {
+     "name": "Zercher squat",
+     "scheme": "2 x 10, rest 90 s"
+    },
+    {
+     "name": "DB or KB farmers carry",
+     "scheme": "4 x 20 yd, rest 60 s"
+    }
+   ]
+  },
+  "tree_trunk_thighs": {
+   "name": "Tree Trunk Thighs",
+   "source": "Season 11 (2025), Day 6",
+   "category": "volume",
+   "focus": "Front squat 5x5 plus a full-body superset day",
+   "warmup": "5 jumping jacks, 5 push-ups; repeat as needed.",
+   "main": [
+    {
+     "name": "Back squat",
+     "lift": "squat",
+     "rows": [
+      {
+       "sets": 1,
+       "reps": 10,
+       "pct": 50
+      }
+     ],
+     "rest": "as needed"
+    },
+    {
+     "name": "Front squat",
+     "lift": "squat",
+     "rows": [
+      {
+       "sets": 5,
+       "reps": 5,
+       "pct": 47.5
+      }
+     ],
+     "rest": "2 min",
+     "note": "About 45-50% of back squat max."
+    },
+    {
+     "name": "Bench press",
+     "lift": "bench",
+     "rows": [
+      {
+       "sets": 3,
+       "reps": 10,
+       "pct": 60
+      }
+     ],
+     "rest": "2.5 min",
+     "note": "Superset with DB RDL 3x10."
+    }
+   ],
+   "accessories": [
+    {
+     "name": "DB RDL (superset with bench)",
+     "scheme": "3 x 10"
+    },
+    {
+     "name": "Superset: seated DB shoulder press / one-arm DB row",
+     "scheme": "2 x 10 / 2 x 5 each arm, rest 90 s"
+    }
+   ],
+   "finisher": [
+    {
+     "name": "KB swings",
+     "scheme": "10 x 10, rest 60 s"
+    }
+   ]
+  },
+  "stairway_2024": {
+   "name": "The Stairway to Strongville (2024)",
+   "source": "Season 10 (2024), Day 16",
+   "category": "volume",
+   "focus": "Three missions, 66 reps climbing to 80%",
+   "warmup": "Strongville members keep their chili hot — crank up that fire.",
+   "main": [
+    {
+     "name": "Back squat — Stairway",
+     "lift": "squat",
+     "rows": [
+      {
+       "sets": 1,
+       "reps": 8,
+       "pct": 50,
+       "label": "Mission One"
+      },
+      {
+       "sets": 1,
+       "reps": 9,
+       "pct": 55,
+       "label": "Mission One"
+      },
+      {
+       "sets": 1,
+       "reps": 10,
+       "pct": 60,
+       "label": "Mission One"
+      },
+      {
+       "sets": 1,
+       "reps": 6,
+       "pct": 70,
+       "label": "Mission Two"
+      },
+      {
+       "sets": 1,
+       "reps": 7,
+       "pct": 72,
+       "label": "Mission Two"
+      },
+      {
+       "sets": 1,
+       "reps": 8,
+       "pct": 73,
+       "label": "Mission Two"
+      },
+      {
+       "sets": 1,
+       "reps": 3,
+       "pct": 80,
+       "label": "Mission Three"
+      },
+      {
+       "sets": 1,
+       "reps": 4,
+       "pct": 80,
+       "label": "Mission Three"
+      },
+      {
+       "sets": 1,
+       "reps": 5,
+       "pct": 80,
+       "label": "Mission Three"
+      },
+      {
+       "sets": 1,
+       "reps": 6,
+       "pct": 80,
+       "label": "Mission Three"
+      }
+     ],
+     "rest": "2.5 min (Missions 1-2), 3 min (Mission 3)"
+    }
+   ],
+   "accessories": [],
+   "finisher": [
+    {
+     "name": "Planned day off",
+     "scheme": "No finisher today"
+    }
+   ]
+  },
+  "tempo_tuesday": {
+   "name": "Tempo Tuesday",
+   "source": "Season 10 (2024), Day 8",
+   "category": "technique",
+   "focus": "Every rep 5 s down, 2 s pause",
+   "warmup": "Get loose and memorize the rep tempo.",
+   "main": [
+    {
+     "name": "Tempo back squat",
+     "lift": "squat",
+     "rows": [
+      {
+       "sets": 4,
+       "reps": 4,
+       "pct": 60
+      }
+     ],
+     "rest": "2 min",
+     "note": "5 s down, 2 s pause at the bottom, normal speed up."
+    },
+    {
+     "name": "Front squat (tempo)",
+     "lift": "squat",
+     "rows": [
+      {
+       "sets": 3,
+       "reps": 4,
+       "pct": 45
+      }
+     ],
+     "rest": "2 min",
+     "note": "% of back squat max. 5 s down, 2 s pause at the bottom, normal speed up."
+    }
+   ],
+   "accessories": [
+    {
+     "name": "DB Bulgarian split squat (tempo)",
+     "scheme": "3 x 5 each leg, rest 2 min"
+    }
+   ],
+   "finisher": [
+    {
+     "name": "BB RDL (tempo)",
+     "scheme": "3 x 5, rest 90 s"
+    }
+   ]
+  },
+  "frozen_deep_basement": {
+   "name": "Frozen in the Deep Basement",
+   "source": "Season 11 (2025), Day 22",
+   "category": "technique",
+   "focus": "Paused squats, then a 10-set bench pyramid to 90%",
+   "warmup": "Crack the knuckles, trunk twists, a few jumping jacks.",
+   "main": [
+    {
+     "name": "Pause squat",
+     "lift": "squat",
+     "rows": [
+      {
+       "sets": 1,
+       "reps": 5,
+       "pct": 55
+      },
+      {
+       "sets": 1,
+       "reps": 4,
+       "pct": 60
+      },
+      {
+       "sets": 1,
+       "reps": 3,
+       "pct": 65
+      },
+      {
+       "sets": 3,
+       "reps": 2,
+       "pct": 70
+      }
+     ],
+     "rest": "2 min",
+     "note": "2-second pause in the deep bottom position."
+    },
+    {
+     "name": "Bench press — Nothing like a Big Bench",
+     "lift": "bench",
+     "rows": [
+      {
+       "sets": 2,
+       "reps": 10,
+       "pct": 55
+      },
+      {
+       "sets": 2,
+       "reps": 7,
+       "pct": 65
+      },
+      {
+       "sets": 2,
+       "reps": 5,
+       "pct": 73
+      },
+      {
+       "sets": 2,
+       "reps": 3,
+       "pct": 82.5
+      },
+      {
+       "sets": 2,
+       "reps": 1,
+       "pct": 90
+      }
+     ],
+     "rest": "2.5 min"
+    }
+   ],
+   "accessories": [],
+   "finisher": [
+    {
+     "name": "Circuit: DB lateral x15 / skullcrusher x15 / close-grip push-up x8-10",
+     "scheme": "As many rounds as possible in 6:30"
+    }
+   ]
+  },
+  "got_supps": {
+   "name": "Got Supps",
+   "source": "Season 11 (2025), Day 8",
+   "category": "technique",
+   "focus": "Learn the Zercher squat",
+   "warmup": "A nice hit of caffeine; turn on the heated seats if you can.",
+   "main": [
+    {
+     "name": "Back squat (warm-up)",
+     "lift": "squat",
+     "rows": [
+      {
+       "sets": 1,
+       "reps": 10,
+       "pct": 40
+      },
+      {
+       "sets": 1,
+       "reps": 10,
+       "pct": 45
+      }
+     ],
+     "rest": "2 min"
+    },
+    {
+     "name": "Front squat (cool-down)",
+     "lift": "squat",
+     "rows": [
+      {
+       "sets": 3,
+       "reps": 5,
+       "pct": 47.5
+      }
+     ],
+     "rest": "2 min",
+     "note": "Do after the Zercher work. About 45-50% of back squat max."
+    }
+   ],
+   "accessories": [
+    {
+     "name": "BB Zercher squat (light to medium — learn it)",
+     "scheme": "5 x 5, rest 90 s; log weight per set"
+    }
+   ],
+   "finisher": [
+    {
+     "name": "Bodyweight Bulgarian split squat (3 s down, 3 s up)",
+     "scheme": "3 x 10 each leg, rest 2 min"
+    }
+   ]
+  },
+  "farm_strong": {
+   "name": "Farm Strong",
+   "source": "Season 12 (2026), Day 13",
+   "category": "technique",
+   "focus": "Pause squat, Zercher, carries and thrusters",
+   "warmup": "DB or KB farmers carry 4x30 yd, heavier each set, rest 90 s.",
+   "main": [
+    {
+     "name": "Pause squat",
+     "lift": "squat",
+     "rows": [
+      {
+       "sets": 1,
+       "reps": 5,
+       "pct": 60
+      }
+     ],
+     "rest": "as needed",
+     "note": "3-second pause in the deep bottom."
+    }
+   ],
+   "accessories": [
+    {
+     "name": "BB Zercher squat (medium)",
+     "scheme": "3 x 5, rest 2 min"
+    },
+    {
+     "name": "KB or DB waiter / suitcase carry",
+     "scheme": "4 x 40 yd, switch arms halfway"
+    },
+    {
+     "name": "KB or DB squat thruster",
+     "scheme": "5 x 5, rest 90 s"
+    }
+   ],
+   "finisher": [
+    {
+     "name": "KB swings",
+     "scheme": "6 x 10, rest 60 s"
+    }
+   ]
+  },
+  "polo_pump_party": {
+   "name": "Polo Pump Party",
+   "source": "Season 12 (2026), Day 9",
+   "category": "technique",
+   "focus": "Tempo squats, 8x8 press, arm pump",
+   "warmup": "Pick out the perfect polo to get absolutely jacked in.",
+   "main": [
+    {
+     "name": "Tempo back squat",
+     "lift": "squat",
+     "rows": [
+      {
+       "sets": 3,
+       "reps": 5,
+       "pct": 60
+      }
+     ],
+     "rest": "3 min",
+     "note": "5 s down, regular speed up."
+    },
+    {
+     "name": "Standing BB overhead press",
+     "lift": "ohp",
+     "rows": [
+      {
+       "sets": 8,
+       "reps": 8,
+       "pct": null
+      }
+     ],
+     "rest": "90 s"
+    }
+   ],
+   "accessories": [
+    {
+     "name": "Superset: close-grip bench press / DB rear lateral",
+     "scheme": "5 x 10 / 5 x 10, rest 90 s"
+    },
+    {
+     "name": "Superset: triceps pushdown / BB biceps 21s",
+     "scheme": "3 x 25 / 3 x 21, rest 2 min"
+    }
+   ],
+   "finisher": [
+    {
+     "name": "Bumper plate pinch hold",
+     "scheme": "4 x 20 s, rest 90 s"
+    }
+   ]
+  },
+  "business_friday": {
+   "name": "Business Friday, Never Casual",
+   "source": "Season 10 (2024), Day 4",
+   "category": "fullbody",
+   "focus": "5x5 at 75% on squat, bench and deadlift",
+   "warmup": "Iron your favorite polo. It's Business Friday.",
+   "main": [
+    {
+     "name": "Back squat",
+     "lift": "squat",
+     "rows": [
+      {
+       "sets": 5,
+       "reps": 5,
+       "pct": 75
+      }
+     ],
+     "rest": "2–2.5 min"
+    },
+    {
+     "name": "Bench press",
+     "lift": "bench",
+     "rows": [
+      {
+       "sets": 5,
+       "reps": 5,
+       "pct": 75
+      }
+     ],
+     "rest": "2–2.5 min"
+    },
+    {
+     "name": "Deadlift",
+     "lift": "deadlift",
+     "rows": [
+      {
+       "sets": 5,
+       "reps": 5,
+       "pct": 75
+      }
+     ],
+     "rest": "2–2.5 min",
+     "note": "No bouncing the bar off the floor."
+    }
+   ],
+   "accessories": [],
+   "finisher": [
+    {
+     "name": "Triceps + biceps",
+     "scheme": "125 reps each, exercises at your discretion"
+    }
+   ]
+  },
+  "country_strong": {
+   "name": "Country Strong",
+   "source": "Season 11 (2025), Day 9",
+   "category": "fullbody",
+   "focus": "5x5 squat, bench and press, with farmers walks",
+   "warmup": "DB farmers walk 5x40 yd, heavier each set, rest 90 s.",
+   "main": [
+    {
+     "name": "Back squat",
+     "lift": "squat",
+     "rows": [
+      {
+       "sets": 5,
+       "reps": 5,
+       "pct": 72
+      }
+     ],
+     "rest": "2 min"
+    },
+    {
+     "name": "Bench press",
+     "lift": "bench",
+     "rows": [
+      {
+       "sets": 5,
+       "reps": 5,
+       "pct": 72
+      }
+     ],
+     "rest": "2 min"
+    },
+    {
+     "name": "Standing BB overhead press",
+     "lift": "ohp",
+     "rows": [
+      {
+       "sets": 5,
+       "reps": 5,
+       "pct": null
+      }
+     ],
+     "rest": "2 min"
+    }
+   ],
+   "accessories": [],
+   "finisher": [
+    {
+     "name": "Superset: heavy BB biceps curl / DB farmers walk",
+     "scheme": "5 x 5 / 5 x 40 yd, rest 2 min"
+    }
+   ]
+  },
+  "simple_and_strong": {
+   "name": "Simple and STRONG",
+   "source": "Season 12 (2026), Day 7",
+   "category": "fullbody",
+   "focus": "5x3 squat, 5x3 deadlift, lunges",
+   "warmup": "Crank up the music and get ready to strength train.",
+   "main": [
+    {
+     "name": "Back squat",
+     "lift": "squat",
+     "rows": [
+      {
+       "sets": 5,
+       "reps": 3,
+       "pct": 70
+      }
+     ],
+     "rest": "90 s"
+    },
+    {
+     "name": "Deadlift",
+     "lift": "deadlift",
+     "rows": [
+      {
+       "sets": 5,
+       "reps": 3,
+       "pct": 72
+      }
+     ],
+     "rest": "90 s"
+    }
+   ],
+   "accessories": [
+    {
+     "name": "DB reverse lunge (all 5 on one leg, then switch)",
+     "scheme": "3 x 5 each leg, rest 2 min"
+    }
+   ],
+   "finisher": [
+    {
+     "name": "Superset: DB Zottman curl / farmers carry",
+     "scheme": "4 x 10 / 4 x 25 yd, rest 90 s"
+    }
+   ]
+  },
+  "carry_on": {
+   "name": "Carry On My Wayward Son",
+   "source": "Season 10 (2024), Day 3",
+   "category": "fullbody",
+   "focus": "Every lift supersetted with farmers walks",
+   "warmup": "Get awake and loosen up.",
+   "main": [
+    {
+     "name": "Back squat",
+     "lift": "squat",
+     "rows": [
+      {
+       "sets": 5,
+       "reps": 3,
+       "pct": 80
+      }
+     ],
+     "rest": "2.5 min",
+     "note": "Superset with farmers walk 5x30 yd (30-40% of bodyweight in each hand)."
+    }
+   ],
+   "accessories": [
+    {
+     "name": "Farmers walk (superset with squat)",
+     "scheme": "5 x 30 yd, 30-40% of bodyweight in each hand"
+    },
+    {
+     "name": "Superset: BB bent-over row / farmers walk",
+     "scheme": "5 x 5 / 5 x 30 yd, rest 2 min"
+    },
+    {
+     "name": "Superset: heavy alternating DB curl / farmers walk",
+     "scheme": "5 x 5 / 5 x 30 yd, rest 2 min"
+    }
+   ],
+   "finisher": [
+    {
+     "name": "Planned day off",
+     "scheme": "No finisher today"
+    }
+   ]
+  },
+  "thighs_and_wings": {
+   "name": "Thighs and Wings",
+   "source": "Season 10 (2024), Day 9",
+   "category": "fullbody",
+   "focus": "Legs and back supersets",
+   "warmup": "Get 5+ lifting buddies to meet you for legs and back.",
+   "main": [
+    {
+     "name": "Back squat",
+     "lift": "squat",
+     "rows": [
+      {
+       "sets": 5,
+       "reps": 5,
+       "pct": 70
+      }
+     ],
+     "rest": "2.5 min",
+     "note": "Superset with strict pull-ups 5x2-5."
+    }
+   ],
+   "accessories": [
+    {
+     "name": "Strict pull-up, full ROM (superset with squat)",
+     "scheme": "5 x 2-5"
+    },
+    {
+     "name": "Superset: DB reverse lunge / BB bent-over row",
+     "scheme": "3 x 5 / 3 x 10, rest 2 min"
+    }
+   ],
+   "finisher": [
+    {
+     "name": "Superset: one-arm DB row / farmers walk",
+     "scheme": "3 x 10 each arm / 3 x 40 yd, rest 90 s"
+    }
+   ]
+  },
+  "hard_hat": {
+   "name": "Hard Hat and Work Boots",
+   "source": "Season 10 (2024), Day 22",
+   "category": "fullbody",
+   "focus": "7x3 squats with split squats, then deadlifts",
+   "warmup": "Pack the work cooler, fill the thermos. It's a work day.",
+   "main": [
+    {
+     "name": "Back squat",
+     "lift": "squat",
+     "rows": [
+      {
+       "sets": 7,
+       "reps": 3,
+       "pct": 70
+      }
+     ],
+     "rest": "2 min",
+     "note": "Superset with DB Bulgarian split squat 7x3 (light to medium)."
+    },
+    {
+     "name": "Deadlift",
+     "lift": "deadlift",
+     "rows": [
+      {
+       "sets": 5,
+       "reps": 3,
+       "pct": 72.5
+      }
+     ],
+     "rest": "90 s",
+     "note": "70-75%. No bouncing the bar off the floor."
+    }
+   ],
+   "accessories": [
+    {
+     "name": "DB Bulgarian split squat (superset with squat)",
+     "scheme": "7 x 3, light to medium"
+    },
+    {
+     "name": "Tri-set: DB RDL / DB concentration curl / DB lateral raise",
+     "scheme": "4 x 5 / 4 x 10 each arm / 4 x 20, rest 90 s"
+    }
+   ],
+   "finisher": [
+    {
+     "name": "Suitcase / waiter carry",
+     "scheme": "6 x 30 yd (3 each way), rest 90 s"
+    }
+   ]
+  },
+  "abc": {
+   "name": "ABC, Easy as 1, 2, 3",
+   "source": "Season 11 (2025), Day 16",
+   "category": "fullbody",
+   "focus": "Three tri-sets: split squat, front squat, back squat",
+   "warmup": "KB or DB farmers carry 3x40 yd, rest 90 s.",
+   "main": [
+    {
+     "name": "Front squat (tri-set B)",
+     "lift": "squat",
+     "rows": [
+      {
+       "sets": 3,
+       "reps": 5,
+       "pct": 52.5
+      }
+     ],
+     "rest": "2.5 min",
+     "note": "50-55% of back squat max. Tri-set with DB incline press 3x10 and DB lateral raise 3x10."
+    },
+    {
+     "name": "Back squat (tri-set C)",
+     "lift": "squat",
+     "rows": [
+      {
+       "sets": 1,
+       "reps": 5,
+       "pct": 70
+      },
+      {
+       "sets": 1,
+       "reps": 5,
+       "pct": 72
+      },
+      {
+       "sets": 1,
+       "reps": 5,
+       "pct": 75
+      }
+     ],
+     "rest": "3 min",
+     "note": "Tri-set with tempo push-up and KB swings."
+    }
+   ],
+   "accessories": [
+    {
+     "name": "Tri-set A: BB Bulgarian split squat / DB rear lateral / DB shrug",
+     "scheme": "3 x 5 each leg / 3 x 10 / 3 x 10, rest 2 min (do first)"
+    },
+    {
+     "name": "With front squat: DB incline press / DB lateral raise",
+     "scheme": "3 x 10 / 3 x 10"
+    },
+    {
+     "name": "With back squat: tempo push-up (5 s down, 5 s up) / KB swings",
+     "scheme": "3 x 5-10 / 3 x 10"
+    }
+   ],
+   "finisher": [
+    {
+     "name": "Planned day off",
+     "scheme": "No finisher today"
+    }
+   ]
+  },
+  "chicken_noodle_soup": {
+   "name": "Chicken Noodle Soup",
+   "source": "Season 12 (2026), Day 20",
+   "category": "fullbody",
+   "focus": "Light squats, bench countdown to 93%, arms",
+   "warmup": "Do the warm-up that makes you feel good.",
+   "main": [
+    {
+     "name": "Back squat",
+     "lift": "squat",
+     "rows": [
+      {
+       "sets": 5,
+       "reps": 3,
+       "pct": 65
+      }
+     ],
+     "rest": "90 s"
+    },
+    {
+     "name": "Bench press — Countdown",
+     "lift": "bench",
+     "rows": [
+      {
+       "sets": 1,
+       "reps": 5,
+       "pct": 65
+      },
+      {
+       "sets": 1,
+       "reps": 4,
+       "pct": 75
+      },
+      {
+       "sets": 1,
+       "reps": 3,
+       "pct": 82
+      },
+      {
+       "sets": 1,
+       "reps": 2,
+       "pct": 88
+      },
+      {
+       "sets": 1,
+       "reps": 1,
+       "pct": 93
+      }
+     ],
+     "rest": "2 min"
+    }
+   ],
+   "accessories": [
+    {
+     "name": "Superset: seated DB shoulder press / one-arm DB row",
+     "scheme": "3 x 10 / 3 x 5 each arm, rest 2 min"
+    },
+    {
+     "name": "\"Back Arms University\": skullcrusher / close-grip push-up / pushdown",
+     "scheme": "4 x 10 / 4 x 10-12 / 4 x 10, rest 2 min"
+    }
+   ],
+   "finisher": [
+    {
+     "name": "Superset: DB shrug / plate pinch hold",
+     "scheme": "3 x 20 / 3 x 20 s, rest 90 s"
+    }
+   ]
+  },
+  "dead_and_breakfast": {
+   "name": "Dead and Breakfast",
+   "source": "Season 12 (2026), Day 21",
+   "category": "fullbody",
+   "focus": "Deadlift doubles, then a squat \"breakfast\" tri-set",
+   "warmup": "Superset KB swings 3x10 + farmers carry 3x20 yd, rest 90 s.",
+   "main": [
+    {
+     "name": "Deadlift",
+     "lift": "deadlift",
+     "rows": [
+      {
+       "sets": 1,
+       "reps": 2,
+       "pct": 70
+      },
+      {
+       "sets": 1,
+       "reps": 2,
+       "pct": 75
+      },
+      {
+       "sets": 1,
+       "reps": 2,
+       "pct": 80
+      },
+      {
+       "sets": 1,
+       "reps": 2,
+       "pct": 80
+      }
+     ],
+     "rest": "2 min",
+     "note": "No bouncing the bar off the floor."
+    },
+    {
+     "name": "Back squat (\"Breakfast\" tri-set)",
+     "lift": "squat",
+     "rows": [
+      {
+       "sets": 3,
+       "reps": 5,
+       "pct": 70
+      }
+     ],
+     "rest": "2.5 min",
+     "note": "Tri-set with light DB Bulgarian split squat 3x5 per leg and slow strict chin-up 3x3-5."
+    }
+   ],
+   "accessories": [
+    {
+     "name": "With squat: light DB Bulgarian split squat / slow strict chin-up",
+     "scheme": "3 x 5 each leg / 3 x 3-5"
+    }
+   ],
+   "finisher": [
+    {
+     "name": "BB biceps curl, then DB Zottman curl (not a superset)",
+     "scheme": "3 x 10 each, rest 90 s"
+    }
+   ]
+  },
+  "minimum_effective_dose": {
+   "name": "Minimum Effective Dose",
+   "source": "Season 12 (2026), Day 15",
+   "category": "light",
+   "focus": "25 minutes: squat 4x4, deadlift singles to 92%",
+   "warmup": "Get warm, loose and ready for 25 minutes of strength.",
+   "main": [
+    {
+     "name": "Back squat",
+     "lift": "squat",
+     "rows": [
+      {
+       "sets": 4,
+       "reps": 4,
+       "pct": 70
+      }
+     ],
+     "rest": "90 s"
+    },
+    {
+     "name": "Deadlift",
+     "lift": "deadlift",
+     "rows": [
+      {
+       "sets": 1,
+       "reps": 1,
+       "pct": 70
+      },
+      {
+       "sets": 1,
+       "reps": 1,
+       "pct": 80
+      },
+      {
+       "sets": 1,
+       "reps": 1,
+       "pct": 90
+      },
+      {
+       "sets": 1,
+       "reps": 1,
+       "pct": 92
+      }
+     ],
+     "rest": "90 s",
+     "note": "No bouncing the bar off the floor."
+    }
+   ],
+   "accessories": [
+    {
+     "name": "BB RDL (mild)",
+     "scheme": "3 x 5, rest 90 s"
+    }
+   ],
+   "finisher": [
+    {
+     "name": "KB swings",
+     "scheme": "4 x 15, rest 90 s"
+    }
+   ]
+  },
+  "regroup_reload": {
+   "name": "ReGroup and ReLoad",
+   "source": "Season 10 (2024), Day 17",
+   "category": "light",
+   "focus": "Unbroken single sets, then deadlifts — about 30-35 minutes",
+   "warmup": "Light KB swings 5x10, rest 75 s.",
+   "main": [
+    {
+     "name": "Back squat (unbroken)",
+     "lift": "squat",
+     "rows": [
+      {
+       "sets": 1,
+       "reps": 10,
+       "pct": 55
+      }
+     ],
+     "rest": "90 s"
+    },
+    {
+     "name": "Front squat (unbroken)",
+     "lift": "squat",
+     "rows": [
+      {
+       "sets": 1,
+       "reps": 8,
+       "pct": 37.5
+      }
+     ],
+     "rest": "90 s",
+     "note": "35-40% of back squat max."
+    },
+    {
+     "name": "Deadlift",
+     "lift": "deadlift",
+     "rows": [
+      {
+       "sets": 1,
+       "reps": 4,
+       "pct": 65
+      },
+      {
+       "sets": 1,
+       "reps": 4,
+       "pct": 70
+      },
+      {
+       "sets": 1,
+       "reps": 4,
+       "pct": 75
+      },
+      {
+       "sets": 1,
+       "reps": 4,
+       "pct": 75
+      }
+     ],
+     "rest": "2 min",
+     "note": "No bouncing the bar off the floor."
+    }
+   ],
+   "accessories": [
+    {
+     "name": "BB Bulgarian split squat (unbroken, after front squat)",
+     "scheme": "1 x 5 each leg"
+    }
+   ],
+   "finisher": [
+    {
+     "name": "Superset: KB swings / DB lateral",
+     "scheme": "5 x 10 / 5 x 15, rest 75 s"
+    }
+   ]
+  },
+  "cool_down_biscuits": {
+   "name": "Cool Down the Biscuits",
+   "source": "Season 10 (2024), Day 24",
+   "category": "light",
+   "focus": "5x5 at 65% with carries",
+   "warmup": "KB swings 3x10, rest 1 min.",
+   "main": [
+    {
+     "name": "Back squat",
+     "lift": "squat",
+     "rows": [
+      {
+       "sets": 5,
+       "reps": 5,
+       "pct": 65
+      }
+     ],
+     "rest": "2 min",
+     "note": "Superset with farmers walk 5x30 yd (30-40% of bodyweight in each hand)."
+    }
+   ],
+   "accessories": [
+    {
+     "name": "Farmers walk (superset with squat)",
+     "scheme": "5 x 30 yd"
+    },
+    {
+     "name": "Superset: BB RDL / walking bodyweight lunge",
+     "scheme": "4 x 5 / 4 x 10 each leg, rest 90 s"
+    }
+   ],
+   "finisher": [
+    {
+     "name": "KB swings",
+     "scheme": "3 x 10, rest 1 min"
+    }
+   ]
+  },
+  "feel_good_friday": {
+   "name": "Feel Good Friday",
+   "source": "Season 11 (2025), Day 24",
+   "category": "light",
+   "focus": "Upper-body pump; squats only as a warm-up",
+   "warmup": "Back squat 3x5 @50% (below).",
+   "main": [
+    {
+     "name": "Back squat (warm-up)",
+     "lift": "squat",
+     "rows": [
+      {
+       "sets": 3,
+       "reps": 5,
+       "pct": 50
+      }
+     ],
+     "rest": "90 s"
+    }
+   ],
+   "accessories": [
+    {
+     "name": "Superset: DB bench press / one-arm DB row",
+     "scheme": "sets of 10, 5, 5, 5, 10 / 5 x 5, rest 2 min"
+    },
+    {
+     "name": "\"Shoulders like Boulders\": Arnold press / DB lateral / DB shrug",
+     "scheme": "3 x 10 each, rest 2 min"
+    },
+    {
+     "name": "\"Stacked and Jacked\": tempo push-up / heavy alt DB curl / pushdown",
+     "scheme": "4 x 8-10 / 4 x 5 / 4 x 10, rest 2 min"
+    }
+   ],
+   "finisher": [
+    {
+     "name": "Planned day off",
+     "scheme": "No finisher today"
+    }
+   ]
+  },
+  "cruise_control": {
+   "name": "Cruise Control",
+   "source": "Season 11 (2025), Day 29",
+   "category": "light",
+   "focus": "Easy squats, incline press, chin-ups",
+   "warmup": "KB swings 4x10, rest 90 s.",
+   "main": [
+    {
+     "name": "Back squat",
+     "lift": "squat",
+     "rows": [
+      {
+       "sets": 3,
+       "reps": 5,
+       "pct": 50
+      }
+     ],
+     "rest": "2 min"
+    }
+   ],
+   "accessories": [
+    {
+     "name": "DB incline press",
+     "scheme": "4 x 5, then 1 x 10, rest 2 min"
+    },
+    {
+     "name": "Slow strict chin-up (add weight if needed)",
+     "scheme": "4 x 2-5, rest 2 min"
+    }
+   ],
+   "finisher": [
+    {
+     "name": "Planned day off",
+     "scheme": "No finisher today"
+    }
+   ]
+  },
+  "snappy_strong": {
+   "name": "Snappy Strong",
+   "source": "Season 10 (2024), Day 28",
+   "category": "peak",
+   "focus": "Fast, snappy doubles and triples at 70% — 30-35 minutes",
+   "warmup": "Decide you'll move the weights fast and snappy today.",
+   "main": [
+    {
+     "name": "Snappy back squat",
+     "lift": "squat",
+     "rows": [
+      {
+       "sets": 5,
+       "reps": 2,
+       "pct": 70
+      }
+     ],
+     "rest": "2 min",
+     "note": "Superset with slow strict chin-up 5x3-6."
+    },
+    {
+     "name": "Bench press (be snappy)",
+     "lift": "bench",
+     "rows": [
+      {
+       "sets": 5,
+       "reps": 3,
+       "pct": 70
+      }
+     ],
+     "rest": "2 min",
+     "note": "Superset with one-arm DB row 5x5."
+    }
+   ],
+   "accessories": [
+    {
+     "name": "Slow strict chin-up (with squat)",
+     "scheme": "5 x 3-6"
+    },
+    {
+     "name": "One-arm DB row (with bench)",
+     "scheme": "5 x 5"
+    }
+   ],
+   "finisher": [
+    {
+     "name": "Superset: skullcrusher / KB swings",
+     "scheme": "3 x 15 / 3 x 10, rest 60 s"
+    }
+   ]
+  },
+  "party_prepping": {
+   "name": "Party Prepping",
+   "source": "Season 12 (2026), Day 27",
+   "category": "peak",
+   "focus": "Speedy squats — finish each set as fast as you can",
+   "warmup": "Walk the weight room, high-five everyone, invite them to max day.",
+   "main": [
+    {
+     "name": "Speedy back squat",
+     "lift": "squat",
+     "rows": [
+      {
+       "sets": 4,
+       "reps": 3,
+       "pct": 65
+      }
+     ],
+     "rest": "2 min",
+     "note": "See how quickly you can finish each set."
+    }
+   ],
+   "accessories": [
+    {
+     "name": "One-arm DB row (heavy)",
+     "scheme": "4 x 5 each arm, rest 2 min"
+    },
+    {
+     "name": "BB biceps curl",
+     "scheme": "4 x 5, rest 2 min"
+    }
+   ],
+   "finisher": [
+    {
+     "name": "DB or KB farmers carry",
+     "scheme": "3 x 25 yd, rest 90 s"
+    }
+   ]
+  },
+  "day_before_2025": {
+   "name": "The Day Before the Day Before (2025)",
+   "source": "Season 11 (2025), Day 28",
+   "category": "peak",
+   "focus": "Get in, get to work, get out",
+   "warmup": "DB or KB farmers carry 4x20 yd, heavier each set, rest 90 s.",
+   "main": [
+    {
+     "name": "Back squat (fast and snappy)",
+     "lift": "squat",
+     "rows": [
+      {
+       "sets": 5,
+       "reps": 3,
+       "pct": 65
+      }
+     ],
+     "rest": "2 min"
+    },
+    {
+     "name": "Snatch-grip deadlift",
+     "lift": "deadlift",
+     "rows": [
+      {
+       "sets": 4,
+       "reps": 4,
+       "pct": 55
+      }
+     ],
+     "rest": "2 min",
+     "note": "50-60% of regular deadlift max.",
+     "log_as": "snatch-grip deadlift"
+    },
+    {
+     "name": "Standing BB overhead press (strict)",
+     "lift": "ohp",
+     "rows": [
+      {
+       "sets": 3,
+       "reps": 5,
+       "pct": null
+      }
+     ],
+     "rest": "2 min"
+    }
+   ],
+   "accessories": [],
+   "finisher": [
+    {
+     "name": "Superset: DB concentration curl / DB shrug",
+     "scheme": "3 x 10 / 3 x 10, rest 90 s"
+    }
+   ]
+  },
+  "day_before_2026": {
+   "name": "The Day Before the Day Before (2026)",
+   "source": "Season 12 (2026), Day 28",
+   "category": "peak",
+   "focus": "Speedy singles, bench to 92%",
+   "warmup": "Superset KB swings 3x10 + bodyweight Bulgarian split squat 3x5 each leg, rest 2 min.",
+   "main": [
+    {
+     "name": "Speedy back squat singles",
+     "lift": "squat",
+     "rows": [
+      {
+       "sets": 1,
+       "reps": 1,
+       "pct": 65
+      },
+      {
+       "sets": 1,
+       "reps": 1,
+       "pct": 70
+      },
+      {
+       "sets": 1,
+       "reps": 1,
+       "pct": 75
+      },
+      {
+       "sets": 1,
+       "reps": 1,
+       "pct": 70
+      }
+     ],
+     "rest": "90 s"
+    },
+    {
+     "name": "Bench press",
+     "lift": "bench",
+     "rows": [
+      {
+       "sets": 1,
+       "reps": 5,
+       "pct": 70
+      },
+      {
+       "sets": 1,
+       "reps": 3,
+       "pct": 80
+      },
+      {
+       "sets": 1,
+       "reps": 1,
+       "pct": 88
+      },
+      {
+       "sets": 1,
+       "reps": 1,
+       "pct": 92
+      }
+     ],
+     "rest": "2.5 min"
+    }
+   ],
+   "accessories": [
+    {
+     "name": "BB RDL (medium)",
+     "scheme": "3 x 5, rest 2 min"
+    }
+   ],
+   "finisher": [
+    {
+     "name": "Close-grip push-up",
+     "scheme": "3 x 8-12, rest 90 s"
+    }
+   ]
+  },
+  "one_last_get_right": {
+   "name": "One Last Get Right",
+   "source": "Season 12 (2026), Day 29",
+   "category": "peak",
+   "focus": "Speedy doubles, then rest up for max day",
+   "warmup": "Make your playlist, plan your max-day warm-up, remind your friends to come.",
+   "main": [
+    {
+     "name": "Speedy back squat doubles",
+     "lift": "squat",
+     "rows": [
+      {
+       "sets": 1,
+       "reps": 2,
+       "pct": 55
+      },
+      {
+       "sets": 1,
+       "reps": 2,
+       "pct": 60
+      },
+      {
+       "sets": 1,
+       "reps": 2,
+       "pct": 50
+      }
+     ],
+     "rest": "90 s"
+    }
+   ],
+   "accessories": [
+    {
+     "name": "Slow strict chin-up",
+     "scheme": "5 x 2, rest 90 s"
+    },
+    {
+     "name": "Bumper plate pinch hold",
+     "scheme": "4 x 20 s, rest 90 s"
+    }
+   ],
+   "finisher": [
+    {
+     "name": "Planned day off",
+     "scheme": "No finisher today"
+    }
+   ],
+   "note": "Only a 15-minute walk today. Sleep for the big one."
+  },
+  "trickle_charger": {
+   "name": "Trickle Charger",
+   "source": "Season 10 (2024), Day 29",
+   "category": "peak",
+   "focus": "Fast 5s at 55% — 20-25 minutes",
+   "warmup": "10 jumping jacks, crack the knuckles, 5 push-ups; repeat as needed.",
+   "main": [
+    {
+     "name": "Back squat (move it fast)",
+     "lift": "squat",
+     "rows": [
+      {
+       "sets": 3,
+       "reps": 5,
+       "pct": 55
+      }
+     ],
+     "rest": "90 s"
+    }
+   ],
+   "accessories": [
+    {
+     "name": "Tri-set: DB lateral / KB swings / farmers walk",
+     "scheme": "4 x 10 / 4 x 10 / 4 x 30 yd, rest 90 s"
+    }
+   ],
+   "finisher": [
+    {
+     "name": "Cooldown",
+     "scheme": "Do the warm-up again"
+    }
+   ]
+  },
+  "business_party": {
+   "name": "Business Party (Max Day)",
+   "source": "Season 12 (2026), Day 30",
+   "category": "max",
+   "focus": "Squat max test",
+   "warmup": "Kick down the door. Fire in the belly before you start squatting.",
+   "main": [
+    {
+     "name": "Back squat — MAX TEST",
+     "lift": "squat",
+     "rows": [
+      {
+       "sets": 1,
+       "reps": 5,
+       "pct": 50,
+       "label": "Ramp"
+      },
+      {
+       "sets": 1,
+       "reps": 2,
+       "pct": 67,
+       "label": "Ramp"
+      },
+      {
+       "sets": 1,
+       "reps": 1,
+       "pct": 82,
+       "label": "Ramp"
+      },
+      {
+       "sets": 1,
+       "reps": 1,
+       "pct": 93,
+       "label": "Ramp"
+      },
+      {
+       "sets": 1,
+       "reps": 1,
+       "pct": 100,
+       "label": "Ramp"
+      },
+      {
+       "sets": 1,
+       "reps": 1,
+       "pct": 102.5,
+       "label": "Singles — or 105%"
+      },
+      {
+       "sets": 1,
+       "reps": 1,
+       "pct": 107.5,
+       "label": "Singles — or 110%"
+      },
+      {
+       "sets": 1,
+       "reps": 1,
+       "pct": 112.5,
+       "label": "Singles — or 115%"
+      }
+     ],
+     "rest": "2 min (ramp), 2.5–3 min (singles)",
+     "note": "Pick the smaller or bigger jump each time based on how fast the last one moved. Compete! Strain! Win! Squat your max with other people around.",
+     "record": "New 1RM"
+    }
+   ],
+   "accessories": [],
+   "finisher": [
+    {
+     "name": "Planned day off",
+     "scheme": "No finisher today"
+    }
+   ]
+  },
+  "pr_party": {
+   "name": "The PR Party (Max Day)",
+   "source": "Season 10 (2024), Day 30",
+   "category": "max",
+   "focus": "Squat max test",
+   "warmup": "Kick the door down; chili so hot your nickname is \"Dragon Breath.\"",
+   "main": [
+    {
+     "name": "Back squat — MAX TEST",
+     "lift": "squat",
+     "rows": [
+      {
+       "sets": 1,
+       "reps": 5,
+       "pct": 55,
+       "label": "Ramp"
+      },
+      {
+       "sets": 1,
+       "reps": 3,
+       "pct": 65,
+       "label": "Ramp"
+      },
+      {
+       "sets": 1,
+       "reps": 2,
+       "pct": 75,
+       "label": "Ramp"
+      },
+      {
+       "sets": 1,
+       "reps": 1,
+       "pct": 85,
+       "label": "Ramp"
+      },
+      {
+       "sets": 1,
+       "reps": 1,
+       "pct": 93,
+       "label": "Ramp"
+      },
+      {
+       "sets": 1,
+       "reps": 1,
+       "pct": 100,
+       "label": "Ramp"
+      },
+      {
+       "sets": 1,
+       "reps": 1,
+       "pct": 105,
+       "label": "Singles"
+      },
+      {
+       "sets": 1,
+       "reps": 1,
+       "pct": 108,
+       "label": "Singles"
+      },
+      {
+       "sets": 1,
+       "reps": 1,
+       "pct": 110,
+       "label": "Singles"
+      },
+      {
+       "sets": 1,
+       "reps": 1,
+       "pct": 112,
+       "label": "Singles"
+      },
+      {
+       "sets": "Keep climbing",
+       "reps": 1,
+       "pct": null,
+       "label": "Keep going while it's there"
+      }
+     ],
+     "rest": "2–2.5 min (ramp), 2.5–3 min (singles)",
+     "note": "Keep climbing 2-3% per single while it's moving.",
+     "record": "New 1RM"
+    }
+   ],
+   "accessories": [],
+   "finisher": [
+    {
+     "name": "Planned day off",
+     "scheme": "No finisher today"
+    }
+   ]
+  },
+  "hangover": {
+   "name": "The Hangover",
+   "source": "Season 10 (2024), Day 31",
+   "category": "postmax",
+   "focus": "Easy day after max day",
+   "warmup": "Snack on some Halloween candy.",
+   "main": [
+    {
+     "name": "Back squat",
+     "lift": "squat",
+     "rows": [
+      {
+       "sets": 5,
+       "reps": 5,
+       "pct": 62.5
+      }
+     ],
+     "rest": "90 s",
+     "note": "60-65%."
+    },
+    {
+     "name": "Deadlift",
+     "lift": "deadlift",
+     "rows": [
+      {
+       "sets": 4,
+       "reps": 3,
+       "pct": 72.5
+      }
+     ],
+     "rest": "2 min",
+     "note": "70-75%. Superset with slow strict chin-up 4x3-6."
+    }
+   ],
+   "accessories": [
+    {
+     "name": "Superset: close-grip bench press / BB bent-over row",
+     "scheme": "5 x 10 / 5 x 10, rest 2 min"
+    },
+    {
+     "name": "Slow strict chin-up (with deadlift)",
+     "scheme": "4 x 3-6"
+    }
+   ],
+   "finisher": [
+    {
+     "name": "Triceps / biceps / shrugs",
+     "scheme": "100 reps each, at your discretion"
+    }
+   ]
+  },
+  "aftermath": {
+   "name": "The Aftermath",
+   "source": "Season 11 (2025), Day 31",
+   "category": "postmax",
+   "focus": "Easy day after max day",
+   "warmup": "5 jumping jacks, 3 claps, a big Ric Flair \"Woo.\"",
+   "main": [
+    {
+     "name": "Back squat",
+     "lift": "squat",
+     "rows": [
+      {
+       "sets": 2,
+       "reps": 10,
+       "pct": 50
+      }
+     ],
+     "rest": "2.5 min"
+    },
+    {
+     "name": "Close-grip bench press",
+     "lift": "bench",
+     "rows": [
+      {
+       "sets": 10,
+       "reps": 10,
+       "pct": 38.5
+      }
+     ],
+     "rest": "90 s",
+     "note": "About 37-40% of bench max. Superset with KB swings 10x10.",
+     "log_as": "close-grip bench"
+    }
+   ],
+   "accessories": [
+    {
+     "name": "KB swings (with close-grip bench)",
+     "scheme": "10 x 10"
+    },
+    {
+     "name": "Superset: slow strict chin-up / DB pullover",
+     "scheme": "4 x 2-5 / 4 x 5, rest 2 min"
+    }
+   ],
+   "finisher": [
+    {
+     "name": "BB biceps curl",
+     "scheme": "10 x 10, rest 75 s"
+    }
+   ]
+  }
+ }
+}

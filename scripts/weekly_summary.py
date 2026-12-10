@@ -43,8 +43,8 @@ def fmt_range(a, b):
 def summarize(program, lift_log, food_log, health, profile, week_start):
     week_end = week_start + timedelta(days=6)
     start = date.fromisoformat(program["start_date"])
-    idx = (week_start - start).days // 7 + 1
     total = program["weeks_total"]
+    idx = (week_start - start).days // 7 % total + 1  # week within the current block; blocks repeat
     in_week = lambda d: week_start.isoformat() <= d <= week_end.isoformat()
 
     lifts = [e for e in lift_log if in_week(e.get("date", "")) and e.get("weight_lb") and e.get("reps")]
@@ -140,8 +140,8 @@ def main():
         tomorrow = datetime.now(ZoneInfo(program.get("timezone", "America/Chicago"))).date() + timedelta(days=1)
         ws = tomorrow - timedelta(days=(tomorrow.weekday() + 1) % 7) - timedelta(days=7)
     start = date.fromisoformat(program["start_date"])
-    if not (0 <= (ws - start).days // 7 < program["weeks_total"]):
-        print(f"{ws} is outside the program block; no summary written.")
+    if (ws - start).days < 0:
+        print(f"{ws} is before the program started; no summary written.")
         TXT.unlink(missing_ok=True)  # don't let the Shortcut resend an old week
         return
     s = summarize(program, load("lift-log.json", []), load("food-log.json", []), load("health-daily.json", []), load("profile.json", None), ws)

@@ -1019,6 +1019,7 @@
 
   // Name used in lift-log.json. Plain variants feed the Strength Progression chart.
   function exerciseKey(b){
+    if(b.log_as) return b.log_as;
     const n = b.name.toLowerCase();
     if(n.startsWith('front squat')) return 'front squat';
     if(n.startsWith('pause squat')) return 'pause squat';
@@ -1178,7 +1179,9 @@
 
         <div class="card">
           <div style="font-size:17px; font-weight:800;">${escapeHtml(s.title)}</div>
-          <div class="note" style="margin:2px 0 14px;">${escapeHtml(s.focus)} · edit the weight or reps if you did something different, then tap Done</div>
+          <div class="note" style="margin:2px 0 ${s.warmup || s.note ? '8' : '14'}px;">${escapeHtml(s.focus)} · edit the weight or reps if you did something different, then tap Done</div>
+          ${s.warmup ? `<div class="note" style="margin:0 0 ${s.note ? '4' : '14'}px;"><b>Warm-up:</b> ${escapeHtml(s.warmup)}</div>` : ''}
+          ${s.note ? `<div class="note" style="margin:0 0 14px;">${escapeHtml(s.note)}</div>` : ''}
           ${blocksHtml}
           <button class="save-btn" id="saveBtn" ${pending.length ? '' : 'disabled'}>${pending.length ? `Save ${pending.length} to lift log` : 'Tap Done on sets to log them'}</button>
           ${msg ? `<div class="note" style="text-align:center;">${msg}</div>` : ''}
