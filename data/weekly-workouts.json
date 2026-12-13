@@ -1940,8 +1940,368 @@
      ]
     }
    ]
+  },
+  "2026-12-13": {
+   "week_start": "2026-12-13",
+   "week_end": "2026-12-19",
+   "generated_at": "2026-12-13T20:15:29+00:00",
+   "block": 1,
+   "week": 7,
+   "weeks_total": 8,
+   "theme": "Top end + rematch",
+   "status": "active",
+   "maxes_lb": {
+    "squat": 295,
+    "bench": 225,
+    "deadlift": 315,
+    "ohp": 130,
+    "incline": 185
+   },
+   "rules": [
+    "Do the sessions in order: 1, 2, 3, 4. Finish all four before the next week starts.",
+    "Every session has squats, like Squatober. Lift no more than 3 days in a row.",
+    "Use the rest times listed with each lift.",
+    "% is of the training max below. Front squat % is of your back squat max.",
+    "Timed tests and max day: record your result in the box under the lift."
+   ],
+   "conditioning": [
+    {
+     "mode": "Swim",
+     "session": "20–30 min technique + easy aerobic sets",
+     "timing": "Day after a heavy or test session"
+    },
+    {
+     "mode": "Bike",
+     "session": "30–45 min zone 2, or intervals",
+     "timing": "Intervals at least 24 h before a heavy or test session"
+    },
+    {
+     "mode": "Run",
+     "session": "20–30 min easy",
+     "timing": "Not the day before a heavy or test session"
+    }
+   ],
+   "sessions": [
+    {
+     "id": 1,
+     "workout_id": "dress_rehearsal",
+     "title": "Session 1 — The Dress Rehearsal",
+     "focus": "Three descending pyramids, last single at 95% · Squatober Season 10 (2024), Day 25",
+     "warmup": "Caffeinate, crack the knuckles, chili temp on lava level.",
+     "main": [
+      {
+       "name": "Back squat — Dress Rehearsal",
+       "lift": "squat",
+       "rows": [
+        {
+         "sets": 1,
+         "reps": 5,
+         "pct": 60,
+         "label": "1st skit",
+         "lb": 175
+        },
+        {
+         "sets": 1,
+         "reps": 4,
+         "pct": 70,
+         "label": "1st skit",
+         "lb": 205
+        },
+        {
+         "sets": 1,
+         "reps": 3,
+         "pct": 80,
+         "label": "1st skit",
+         "lb": 235
+        },
+        {
+         "sets": 1,
+         "reps": 2,
+         "pct": 85,
+         "label": "1st skit",
+         "lb": 250
+        },
+        {
+         "sets": 1,
+         "reps": 1,
+         "pct": 90,
+         "label": "1st skit",
+         "lb": 265
+        },
+        {
+         "sets": 1,
+         "reps": 3,
+         "pct": 82,
+         "label": "2nd skit",
+         "lb": 240
+        },
+        {
+         "sets": 1,
+         "reps": 2,
+         "pct": 88,
+         "label": "2nd skit",
+         "lb": 260
+        },
+        {
+         "sets": 1,
+         "reps": 1,
+         "pct": 93,
+         "label": "2nd skit",
+         "lb": 275
+        },
+        {
+         "sets": 1,
+         "reps": 2,
+         "pct": 90,
+         "label": "3rd skit",
+         "lb": 265
+        },
+        {
+         "sets": 1,
+         "reps": 1,
+         "pct": 95,
+         "label": "3rd skit",
+         "lb": 280
+        }
+       ],
+       "rest": "2.5–3.5 min",
+       "max_lb": 295
+      },
+      {
+       "name": "Bench press",
+       "lift": "bench",
+       "rows": [
+        {
+         "sets": 5,
+         "reps": 5,
+         "pct": 70,
+         "lb": 160
+        }
+       ],
+       "rest": "2 min",
+       "max_lb": 225
+      }
+     ],
+     "accessories": [
+      {
+       "name": "Slow strict chin-up (full ROM)",
+       "scheme": "4 x 3-6, rest 2 min"
+      }
+     ],
+     "finisher": [
+      {
+       "name": "Superset: close-grip bench press / BB biceps curl",
+       "scheme": "4 x 10 / 4 x 10, rest 90 s"
+      }
+     ]
+    },
+    {
+     "id": 2,
+     "workout_id": "chicken_noodle_soup",
+     "title": "Session 2 — Chicken Noodle Soup",
+     "focus": "Light squats, bench countdown to 93%, arms · Squatober Season 12 (2026), Day 20",
+     "warmup": "Do the warm-up that makes you feel good.",
+     "main": [
+      {
+       "name": "Back squat",
+       "lift": "squat",
+       "rows": [
+        {
+         "sets": 5,
+         "reps": 3,
+         "pct": 65,
+         "lb": 190
+        }
+       ],
+       "rest": "90 s",
+       "max_lb": 295
+      },
+      {
+       "name": "Bench press — Countdown",
+       "lift": "bench",
+       "rows": [
+        {
+         "sets": 1,
+         "reps": 5,
+         "pct": 65,
+         "lb": 145
+        },
+        {
+         "sets": 1,
+         "reps": 4,
+         "pct": 75,
+         "lb": 170
+        },
+        {
+         "sets": 1,
+         "reps": 3,
+         "pct": 82,
+         "lb": 185
+        },
+        {
+         "sets": 1,
+         "reps": 2,
+         "pct": 88,
+         "lb": 200
+        },
+        {
+         "sets": 1,
+         "reps": 1,
+         "pct": 93,
+         "lb": 210
+        }
+       ],
+       "rest": "2 min",
+       "max_lb": 225
+      }
+     ],
+     "accessories": [
+      {
+       "name": "Superset: seated DB shoulder press / one-arm DB row",
+       "scheme": "3 x 10 / 3 x 5 each arm, rest 2 min"
+      },
+      {
+       "name": "\"Back Arms University\": skullcrusher / close-grip push-up / pushdown",
+       "scheme": "4 x 10 / 4 x 10-12 / 4 x 10, rest 2 min"
+      }
+     ],
+     "finisher": [
+      {
+       "name": "Superset: DB shrug / plate pinch hold",
+       "scheme": "3 x 20 / 3 x 20 s, rest 90 s"
+      }
+     ]
+    },
+    {
+     "id": 3,
+     "workout_id": "rematch_2025",
+     "title": "Session 3 — The Rematch (2025)",
+     "focus": "Pressure Cooker part 2: max sets of 2 at 81.5% in 10 minutes · Squatober Season 11 (2025), Day 15",
+     "warmup": "Time to compete; chili is HOT.",
+     "main": [
+      {
+       "name": "Back squat — Rematch",
+       "lift": "squat",
+       "rows": [
+        {
+         "sets": 1,
+         "reps": 5,
+         "pct": 60,
+         "label": "Warm-up",
+         "lb": 175
+        },
+        {
+         "sets": 1,
+         "reps": 3,
+         "pct": 70,
+         "label": "Warm-up",
+         "lb": 205
+        },
+        {
+         "sets": 1,
+         "reps": 2,
+         "pct": 75,
+         "label": "Warm-up",
+         "lb": 220
+        },
+        {
+         "sets": "Max in 10 min",
+         "reps": 2,
+         "pct": 81.5,
+         "label": "Test",
+         "lb": 240
+        }
+       ],
+       "rest": "as needed",
+       "note": "As many sets of 2 @81.5% as you can in 10 minutes. Beat last week's Pressure Cooker.",
+       "record": "Sets completed",
+       "max_lb": 295
+      }
+     ],
+     "accessories": [
+      {
+       "name": "Superset: BB RDL (light) / DB shrug (heavy)",
+       "scheme": "4 x 8 / 4 x 10, rest 2 min"
+      }
+     ],
+     "finisher": [
+      {
+       "name": "DB reverse lunge, 5 each leg",
+       "scheme": "As many sets as possible in 5 min, holding 5-15% of bodyweight per hand"
+      }
+     ]
+    },
+    {
+     "id": 4,
+     "workout_id": "minimum_effective_dose",
+     "title": "Session 4 — Minimum Effective Dose",
+     "focus": "25 minutes: squat 4x4, deadlift singles to 92% · Squatober Season 12 (2026), Day 15",
+     "warmup": "Get warm, loose and ready for 25 minutes of strength.",
+     "main": [
+      {
+       "name": "Back squat",
+       "lift": "squat",
+       "rows": [
+        {
+         "sets": 4,
+         "reps": 4,
+         "pct": 70,
+         "lb": 205
+        }
+       ],
+       "rest": "90 s",
+       "max_lb": 295
+      },
+      {
+       "name": "Deadlift",
+       "lift": "deadlift",
+       "rows": [
+        {
+         "sets": 1,
+         "reps": 1,
+         "pct": 70,
+         "lb": 220
+        },
+        {
+         "sets": 1,
+         "reps": 1,
+         "pct": 80,
+         "lb": 250
+        },
+        {
+         "sets": 1,
+         "reps": 1,
+         "pct": 90,
+         "lb": 285
+        },
+        {
+         "sets": 1,
+         "reps": 1,
+         "pct": 92,
+         "lb": 290
+        }
+       ],
+       "rest": "90 s",
+       "note": "No bouncing the bar off the floor.",
+       "max_lb": 315
+      }
+     ],
+     "accessories": [
+      {
+       "name": "BB RDL (mild)",
+       "scheme": "3 x 5, rest 90 s"
+      }
+     ],
+     "finisher": [
+      {
+       "name": "KB swings",
+       "scheme": "4 x 15, rest 90 s"
+      }
+     ]
+    }
+   ]
   }
  },
- "program": "Squatober-style 4-day block",
- "latest_week_start": "2026-12-06"
+ "program": "Squatober rotation, 4 days a week",
+ "latest_week_start": "2026-12-13"
 }
