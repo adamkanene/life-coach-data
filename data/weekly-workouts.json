@@ -2591,11 +2591,11 @@
   "2026-12-27": {
    "week_start": "2026-12-27",
    "week_end": "2027-01-02",
-   "generated_at": "2026-12-22T22:53:35+00:00",
+   "generated_at": "2026-12-22T22:57:23+00:00",
    "block": 1,
    "week": 9,
    "weeks_total": 9,
-   "theme": "Max week",
+   "theme": "Cooldown + max day",
    "status": "active",
    "locked": true,
    "locked_note": "Hand-built push/pull/legs week. The Saturday job leaves locked weeks alone.",
@@ -2607,10 +2607,11 @@
     "incline": 185
    },
    "rules": [
-    "Max week: Push (bench + OHP), Legs (squat), Pull (deadlift), in that order.",
-    "Leave at least 48 hours between the squat max and the deadlift max.",
-    "Record your best single in the New 1RM box under each lift, then send Claude your new maxes to build the next block.",
-    "Lift with a spotter or safeties. Stop a lift when a single grinds — no misses."
+    "Max week: two cooldown days, then max day. Do them in order.",
+    "Cooldown days are short and fast: move every rep quickly and leave feeling fresh.",
+    "Take a full rest day before max day. Squat, then bench, then deadlift, with 10-15 min between lifts.",
+    "Record your best single in each New 1RM box, then send Claude your new maxes to build the next block.",
+    "Use a spotter or safeties. Stop a lift when a single grinds — no misses."
    ],
    "conditioning": [
     {
@@ -2632,140 +2633,149 @@
    "sessions": [
     {
      "id": 1,
-     "title": "Session 1 — Push · Bench + OHP max",
-     "focus": "Test your bench max, then overhead press · Squatober Max-day ramp from Business Party (Squatober 2026)",
-     "warmup": "Band pull-aparts 2x15, push-ups 2x10, empty bar 2x10. Fire in the belly before the first heavy single.",
+     "title": "Session 1 — Cooldown · Trickle Charger",
+     "focus": "Fast, light 5s to stay sharp — 20-25 minutes · Squatober Set format from Trickle Charger (Squatober 2024)",
+     "warmup": "10 jumping jacks, crack the knuckles, 5 push-ups; repeat as needed.",
      "main": [
       {
-       "name": "Bench press — MAX TEST",
+       "name": "Back squat (move it fast)",
+       "lift": "squat",
+       "rows": [
+        {
+         "sets": 3,
+         "reps": 5,
+         "pct": 55,
+         "lb": 160
+        }
+       ],
+       "rest": "90 s",
+       "note": "Every rep fast out of the hole.",
+       "max_lb": 295
+      },
+      {
+       "name": "Bench press (move it fast)",
        "lift": "bench",
        "rows": [
         {
-         "sets": 1,
+         "sets": 3,
          "reps": 5,
-         "pct": 50,
-         "label": "Ramp",
-         "lb": 115
-        },
-        {
-         "sets": 1,
-         "reps": 2,
-         "pct": 67,
-         "label": "Ramp",
-         "lb": 150
-        },
-        {
-         "sets": 1,
-         "reps": 1,
-         "pct": 82,
-         "label": "Ramp",
-         "lb": 185
-        },
-        {
-         "sets": 1,
-         "reps": 1,
-         "pct": 93,
-         "label": "Ramp",
-         "lb": 210
-        },
-        {
-         "sets": 1,
-         "reps": 1,
-         "pct": 100,
-         "label": "Ramp",
-         "lb": 225
-        },
-        {
-         "sets": 1,
-         "reps": 1,
-         "pct": 102.5,
-         "label": "Attempts",
-         "lb": 230
-        },
-        {
-         "sets": "Until it slows",
-         "reps": 1,
-         "pct": null,
-         "label": "Attempts",
-         "lb": null
+         "pct": 55,
+         "lb": 125
         }
        ],
-       "rest": "2 min (ramp), 3 min (attempts)",
-       "note": "After 100%, add 5 lb (or 10 if it flew) per single until it slows. Paused on the chest, with a spotter.",
-       "record": "New 1RM",
+       "rest": "90 s",
        "max_lb": 225
       },
       {
-       "name": "Standing overhead press — MAX TEST",
-       "lift": "ohp",
+       "name": "Deadlift (move it fast)",
+       "lift": "deadlift",
        "rows": [
         {
-         "sets": 1,
+         "sets": 2,
          "reps": 3,
-         "pct": 60,
-         "label": "Ramp",
-         "lb": 80
-        },
-        {
-         "sets": 1,
-         "reps": 1,
-         "pct": 75,
-         "label": "Ramp",
-         "lb": 100
-        },
-        {
-         "sets": 1,
-         "reps": 1,
-         "pct": 85,
-         "label": "Ramp",
-         "lb": 110
-        },
-        {
-         "sets": 1,
-         "reps": 1,
-         "pct": 93,
-         "label": "Ramp",
-         "lb": 120
-        },
-        {
-         "sets": 1,
-         "reps": 1,
-         "pct": 100,
-         "label": "Ramp",
-         "lb": 130
-        },
-        {
-         "sets": "Until it slows",
-         "reps": 1,
-         "pct": null,
-         "label": "Attempts",
-         "lb": null
+         "pct": 55,
+         "lb": 175
         }
        ],
-       "rest": "2 min (ramp), 3 min (attempts)",
-       "note": "Your OHP max is a guess, so this sets a real one. If bench wiped you out, stop at a solid heavy single and log that.",
-       "record": "New 1RM",
-       "max_lb": 130
+       "rest": "90 s",
+       "note": "Snappy pulls, no grinding.",
+       "max_lb": 315
       }
      ],
      "accessories": [
       {
-       "name": "Triceps pushdown (light pump)",
-       "scheme": "2 x 15"
+       "name": "Tri-set: DB lateral raise / KB swings / farmers carry",
+       "scheme": "3 x 10 / 3 x 10 / 3 x 30 yd, rest 90 s"
       }
      ],
      "finisher": [
       {
-       "name": "No finisher",
-       "scheme": "Max day — go home and eat"
+       "name": "Cooldown",
+       "scheme": "Do the warm-up again"
       }
      ]
     },
     {
      "id": 2,
-     "title": "Session 2 — Legs · Squat max",
-     "focus": "Test your squat max · Squatober Max-day ramp from Business Party (Squatober 2026)",
-     "warmup": "5 min easy bike, leg swings, bodyweight squats, then the ramp. Do this at least 48 h after any hard leg work.",
+     "title": "Session 2 — Cooldown · One Last Get Right",
+     "focus": "Speedy doubles, then rest up — about 20 minutes · Squatober Set format from One Last Get Right (Squatober 2026)",
+     "warmup": "Plan your max-day warm-up and attempts, and remind your friends to come.",
+     "main": [
+      {
+       "name": "Speedy back squat doubles",
+       "lift": "squat",
+       "rows": [
+        {
+         "sets": 1,
+         "reps": 2,
+         "pct": 55,
+         "lb": 160
+        },
+        {
+         "sets": 1,
+         "reps": 2,
+         "pct": 60,
+         "lb": 175
+        },
+        {
+         "sets": 1,
+         "reps": 2,
+         "pct": 50,
+         "lb": 150
+        }
+       ],
+       "rest": "90 s",
+       "max_lb": 295
+      },
+      {
+       "name": "Speedy bench press doubles",
+       "lift": "bench",
+       "rows": [
+        {
+         "sets": 1,
+         "reps": 2,
+         "pct": 55,
+         "lb": 125
+        },
+        {
+         "sets": 1,
+         "reps": 2,
+         "pct": 60,
+         "lb": 135
+        },
+        {
+         "sets": 1,
+         "reps": 2,
+         "pct": 50,
+         "lb": 115
+        }
+       ],
+       "rest": "90 s",
+       "max_lb": 225
+      }
+     ],
+     "accessories": [
+      {
+       "name": "Slow strict chin-up",
+       "scheme": "5 x 2, rest 90 s"
+      },
+      {
+       "name": "Bumper plate pinch hold",
+       "scheme": "4 x 20 s, rest 90 s"
+      }
+     ],
+     "finisher": [
+      {
+       "name": "No finisher",
+       "scheme": "15-min walk, then sleep for the big one"
+      }
+     ]
+    },
+    {
+     "id": 3,
+     "title": "Session 3 — Max day · Squat, bench, deadlift",
+     "focus": "Squat, bench and deadlift maxes in meet order · Squatober Max-day ramps from Business Party (2026) and The PR Party (2024)",
+     "warmup": "Take a full rest day before this. 5 min easy bike, leg swings, band pull-aparts, then start the squat ramp. Budget about 2 hours.",
      "main": [
       {
        "name": "Back squat — MAX TEST",
@@ -2821,64 +2831,101 @@
          "lb": 315
         },
         {
-         "sets": 1,
+         "sets": "Until it slows",
          "reps": 1,
-         "pct": 112.5,
-         "label": "Singles — or 115%",
-         "lb": 330
+         "pct": null,
+         "label": "Attempts",
+         "lb": null
         }
        ],
-       "rest": "2 min (ramp), 2.5–3 min (singles)",
-       "note": "Take the smaller or bigger jump each time based on how fast the last single moved. Stop when one grinds.",
+       "rest": "2 min (ramp), 3 min (singles)",
+       "note": "Take the smaller or bigger jump based on how fast the last single moved. Stop when one grinds — save something for bench and deadlift.",
        "record": "New 1RM",
        "max_lb": 295
-      }
-     ],
-     "accessories": [],
-     "finisher": [
+      },
       {
-       "name": "No finisher",
-       "scheme": "Max day — 15-min walk and a big dinner"
-      }
-     ]
-    },
-    {
-     "id": 3,
-     "title": "Session 3 — Pull · Deadlift max",
-     "focus": "Test your deadlift max, then light back work · Squatober Max-day ramp from The PR Party (Squatober 2024)",
-     "warmup": "KB swings 3x10, light RDLs, dead hangs. Leave 48 h after the squat max.",
-     "main": [
+       "name": "Bench press — MAX TEST",
+       "lift": "bench",
+       "rows": [
+        {
+         "sets": 1,
+         "reps": 5,
+         "pct": 50,
+         "label": "Ramp",
+         "lb": 115
+        },
+        {
+         "sets": 1,
+         "reps": 3,
+         "pct": 67,
+         "label": "Ramp",
+         "lb": 150
+        },
+        {
+         "sets": 1,
+         "reps": 1,
+         "pct": 82,
+         "label": "Ramp",
+         "lb": 185
+        },
+        {
+         "sets": 1,
+         "reps": 1,
+         "pct": 93,
+         "label": "Ramp",
+         "lb": 210
+        },
+        {
+         "sets": 1,
+         "reps": 1,
+         "pct": 100,
+         "label": "Ramp",
+         "lb": 225
+        },
+        {
+         "sets": 1,
+         "reps": 1,
+         "pct": 102.5,
+         "label": "Attempts",
+         "lb": 230
+        },
+        {
+         "sets": "Until it slows",
+         "reps": 1,
+         "pct": null,
+         "label": "Attempts",
+         "lb": null
+        }
+       ],
+       "rest": "2 min (ramp), 3 min (attempts)",
+       "note": "Rest 10-15 min after squats before starting. Paused on the chest, with a spotter. Add 5 lb per single until it slows.",
+       "record": "New 1RM",
+       "max_lb": 225
+      },
       {
        "name": "Deadlift — MAX TEST",
        "lift": "deadlift",
        "rows": [
         {
          "sets": 1,
-         "reps": 5,
+         "reps": 3,
          "pct": 55,
          "label": "Ramp",
          "lb": 175
         },
         {
          "sets": 1,
-         "reps": 3,
-         "pct": 65,
-         "label": "Ramp",
-         "lb": 205
-        },
-        {
-         "sets": 1,
          "reps": 2,
-         "pct": 75,
+         "pct": 70,
          "label": "Ramp",
-         "lb": 235
+         "lb": 220
         },
         {
          "sets": 1,
          "reps": 1,
-         "pct": 85,
+         "pct": 82,
          "label": "Ramp",
-         "lb": 270
+         "lb": 260
         },
         {
          "sets": 1,
@@ -2898,40 +2945,24 @@
          "sets": 1,
          "reps": 1,
          "pct": 105,
-         "label": "Singles",
+         "label": "Attempts",
          "lb": 330
         },
         {
-         "sets": 1,
-         "reps": 1,
-         "pct": 108,
-         "label": "Singles",
-         "lb": 340
-        },
-        {
-         "sets": "Keep climbing",
+         "sets": "Until it slows",
          "reps": 1,
          "pct": null,
-         "label": "Keep going while it's there",
+         "label": "Attempts",
          "lb": null
         }
        ],
-       "rest": "2–2.5 min (ramp), 3 min (singles)",
-       "note": "Keep climbing 2-3% per single while it's moving. No hitching, no bouncing.",
+       "rest": "2–2.5 min (ramp), 3 min (attempts)",
+       "note": "Rest 10-15 min after bench. Fewer ramp reps than usual because you've already squatted and benched. No hitching, no bouncing.",
        "record": "New 1RM",
        "max_lb": 315
       }
      ],
-     "accessories": [
-      {
-       "name": "Slow strict chin-up (easy)",
-       "scheme": "3 x 3-5, rest 2 min"
-      },
-      {
-       "name": "BB biceps curl",
-       "scheme": "2 x 10"
-      }
-     ],
+     "accessories": [],
      "finisher": [
       {
        "name": "No finisher",
