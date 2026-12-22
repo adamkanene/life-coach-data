@@ -69,6 +69,11 @@ def build_week(program, library, week_start):
     total = program["weeks_total"]
     base = {"week_start": week_start.isoformat(), "week_end": week_end.isoformat(),
             "generated_at": datetime.now(timezone.utc).isoformat(timespec="seconds")}
+    end = program.get("program_end")
+    if end and week_start > date.fromisoformat(end):
+        base.update({"week": 0, "status": "outside_block",
+                     "message": "Block finished. Send Claude your new maxes to build the next block."})
+        return base
     pos = block_position(program, week_start)
     if pos is None:
         base.update({"week": 0, "status": "outside_block", "message": "Block has not started yet."})
@@ -104,6 +109,12 @@ def main():
         return
 
     out = json.loads(OUT.read_text()) if OUT.exists() else {"weeks": {}}
+    existing = out["weeks"].get(week_start.isoformat())
+    if existing and existing.get("locked"):
+        out["latest_week_start"] = week_start.isoformat()
+        OUT.write_text(json.dumps(out, indent=1, ensure_ascii=False) + "\n")
+        print(f"{week_start} is a hand-built (locked) week; left as is.")
+        return
     out["program"] = program["name"]
     out["weeks"][week_start.isoformat()] = build_week(program, library, week_start)
     out["latest_week_start"] = week_start.isoformat()

@@ -723,7 +723,7 @@
         <div style="display:flex; align-items:center; justify-content:space-between; gap:10px;">
           <div>
             <div style="font-size:15px; font-weight:700;">Week ${progWeek.week} of ${progWeek.weeks_total} \u2014 ${escapeHtml(progWeek.theme)}</div>
-            <div class="note" style="margin-top:3px;">${done} of 4 sessions done this week</div>
+            <div class="note" style="margin-top:3px;">${done} of ${progWeek.sessions.length} sessions done this week</div>
           </div>
           <span class="type-tag type-strength">Strength</span>
         </div>
@@ -1163,9 +1163,9 @@
           <div class="wk-head">
             <div>
               <div class="t">Week ${w.week} of ${w.weeks_total} — ${escapeHtml(w.theme)}</div>
-              <div class="d">${fmtRange(w.week_start, w.week_end)} · do sessions in order, any 4 days</div>
+              <div class="d">${fmtRange(w.week_start, w.week_end)} · do sessions in order, any ${w.sessions.length} days</div>
             </div>
-            <span class="phase-tag">${w.sessions.filter(x => isDone(w, x.id)).length}/4</span>
+            <span class="phase-tag">${w.sessions.filter(x => isDone(w, x.id)).length}/${w.sessions.length}</span>
           </div>
         </div>
 

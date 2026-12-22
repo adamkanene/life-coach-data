@@ -1,7 +1,7 @@
 {
  "name": "Squatober rotation, 4 days a week",
  "start_date": "2026-11-01",
- "weeks_total": 8,
+ "weeks_total": 9,
  "timezone": "America/Chicago",
  "round_to_lb": 5,
  "maxes_lb": {
@@ -14,7 +14,7 @@
  "maxes_note": "OHP set to 130 (95% of 135) because that max is uncertain.",
  "library": "data/squatober-library.json",
  "rotation_start": "2026-12-13",
- "rotation_note": "Each slot lists Squatober workouts by id (see the library). Block 1 uses the first id in every slot, block 2 the second, and so on, wrapping around, so later blocks get different workouts. Week 8 is always peaking week, and its last session is max day. Session 1 of week 1 is the day-after-max workout. Weeks before rotation_start belong to the old program and are never regenerated. Blocks roll on automatically; update maxes_lb after each max day.",
+ "rotation_note": "Weeks 8-9 (Dec 20 - Jan 2) were hand-built as 3-day push/pull/legs weeks, with week 9 as max week; they are marked locked in weekly-workouts.json and the generator leaves them alone. The program ends after program_end; the block_template below (squat every session) is NOT what Adam wants going forward — he borrows Squatober set/rep/% formats for his own split, he isn't doing Squatober. Rebuild the template for the next block.",
  "rules": [
   "Do the sessions in order: 1, 2, 3, 4. Finish all four before the next week starts.",
   "Every session has squats, like Squatober. Lift no more than 3 days in a row.",
@@ -208,5 +208,6 @@
     ]
    ]
   }
- ]
+ ],
+ "program_end": "2027-01-02"
 }
