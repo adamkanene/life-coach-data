@@ -1306,5 +1306,25 @@
     ],
     "resting_hr": null,
     "hrv": null
+  },
+  {
+    "date": "2026-12-22",
+    "sleep_hours": null,
+    "sleep_quality": null,
+    "active_kcal": null,
+    "resting_kcal": null,
+    "steps": null,
+    "workouts": [
+      {
+        "type": "Run",
+        "minutes": 13,
+        "kcal": 81,
+        "distance_km": 1.18,
+        "avg_hr": 103,
+        "strava_id": 21437883453
+      }
+    ],
+    "resting_hr": null,
+    "hrv": null
   }
 ]
