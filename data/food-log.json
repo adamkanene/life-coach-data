@@ -598,5 +598,25 @@
     "carbs_g": 85,
     "fat_g": 55,
     "source": "label"
+  },
+  {
+    "date": "2026-12-28",
+    "time": "09:00",
+    "description": "2 eggs, cottage cheese serving, Green Machine smoothie",
+    "kcal": 370,
+    "protein_g": 26,
+    "carbs_g": 37,
+    "fat_g": 13,
+    "source": "claude-estimate"
+  },
+  {
+    "date": "2026-12-28",
+    "time": "11:59",
+    "description": "2 slices (1/4 of pizza) Tombstone pepperoni pizza, assuming 12 inch",
+    "kcal": 420,
+    "protein_g": 18,
+    "carbs_g": 44,
+    "fat_g": 19,
+    "source": "claude-estimate"
   }
 ]
