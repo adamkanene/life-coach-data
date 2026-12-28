@@ -1,8 +1,11 @@
 {
-  "unlocked": "",
+  "unlocked": "2026-12-28",
   "days": {
     "2026-12-28": {
-      "creative": false
+      "creative": true,
+      "business": true,
+      "workout": true,
+      "chores": true
     }
   }
 }
