@@ -5,7 +5,7 @@
       "creative": false,
       "business": false,
       "workout": false,
-      "chores": false
+      "chores": true
     }
   }
 }
