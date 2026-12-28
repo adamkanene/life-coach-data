@@ -1,0 +1,12 @@
+{
+  "_about": "Settings for the daily tracker. sessions_without_program is used for the rest-day rule in weeks with no active program. Add trips or sick days to away as {from, to, reason}: they pause streaks. To open Instagram and Reddit on those days too, add each date to unlocked in daily-log.json.",
+  "start": "2027-01-01",
+  "trial_start": "2026-12-28",
+  "sessions_without_program": 3,
+  "unlock_items": [
+    "business",
+    "creative",
+    "chores"
+  ],
+  "away": []
+}
