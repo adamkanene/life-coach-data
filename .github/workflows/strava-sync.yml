@@ -36,5 +36,6 @@ jobs:
           else
             git add data/health-daily.json
             git commit -m "Strava sync: update health-daily.json ($(date -u +%Y-%m-%d))"
+            git pull --rebase origin main
             git push
           fi
