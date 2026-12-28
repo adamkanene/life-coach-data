@@ -628,5 +628,15 @@
     "carbs_g": 67,
     "fat_g": 17,
     "source": "claude-estimate"
+  },
+  {
+    "date": "2026-12-28",
+    "time": "17:47",
+    "description": "Premier Protein shake, 1 (11 fl oz), per label",
+    "kcal": 160,
+    "protein_g": 30,
+    "carbs_g": 4,
+    "fat_g": 3,
+    "source": "label"
   }
 ]
