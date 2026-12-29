@@ -648,5 +648,15 @@
     "carbs_g": 29,
     "fat_g": 51,
     "source": "claude-estimate"
+  },
+  {
+    "date": "2026-12-28",
+    "time": "20:48",
+    "description": "Uncrustable (PB&J, assumed)",
+    "kcal": 210,
+    "protein_g": 6,
+    "carbs_g": 24,
+    "fat_g": 11,
+    "source": "claude-estimate"
   }
 ]
