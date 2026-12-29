@@ -658,5 +658,25 @@
     "carbs_g": 24,
     "fat_g": 11,
     "source": "claude-estimate"
+  },
+  {
+    "date": "2026-12-29",
+    "time": "09:00",
+    "description": "2 eggs, cottage cheese serving, hot vanilla latte",
+    "kcal": 480,
+    "protein_g": 36,
+    "carbs_g": 40,
+    "fat_g": 20,
+    "source": "claude-estimate"
+  },
+  {
+    "date": "2026-12-29",
+    "time": "13:43",
+    "description": "Fried chicken (1 leg, 1 breast), small side pasta with red sauce",
+    "kcal": 830,
+    "protein_g": 60,
+    "carbs_g": 69,
+    "fat_g": 34,
+    "source": "claude-estimate"
   }
 ]
