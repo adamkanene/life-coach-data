@@ -638,5 +638,15 @@
     "carbs_g": 4,
     "fat_g": 3,
     "source": "label"
+  },
+  {
+    "date": "2026-12-28",
+    "time": "20:43",
+    "description": "Fried chicken: 1 wing, 1 thigh, 1 larger piece (assumed breast)",
+    "kcal": 830,
+    "protein_g": 68,
+    "carbs_g": 29,
+    "fat_g": 51,
+    "source": "claude-estimate"
   }
 ]
