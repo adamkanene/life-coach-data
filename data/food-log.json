@@ -678,5 +678,25 @@
     "carbs_g": 69,
     "fat_g": 34,
     "source": "claude-estimate"
+  },
+  {
+    "date": "2026-12-29",
+    "time": "18:00",
+    "description": "Chick-fil-A spicy chicken sandwich, few bites of mac and cheese",
+    "kcal": 550,
+    "protein_g": 32,
+    "carbs_g": 52,
+    "fat_g": 24,
+    "source": "claude-estimate"
+  },
+  {
+    "date": "2026-12-29",
+    "time": "19:05",
+    "description": "Movie theater popcorn, 1/3 of a bucket (assumed large, buttered)",
+    "kcal": 380,
+    "protein_g": 6,
+    "carbs_g": 34,
+    "fat_g": 25,
+    "source": "claude-estimate"
   }
 ]
