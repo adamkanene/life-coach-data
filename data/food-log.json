@@ -718,5 +718,15 @@
     "carbs_g": 35,
     "fat_g": 7,
     "source": "claude-estimate"
+  },
+  {
+    "date": "2026-12-30",
+    "time": "12:38",
+    "description": "Premier Protein shake (11 fl oz, per label), Uncrustable (PB&J, assumed)",
+    "kcal": 370,
+    "protein_g": 36,
+    "carbs_g": 28,
+    "fat_g": 14,
+    "source": "claude-estimate"
   }
 ]
