@@ -211,7 +211,7 @@ function store(k, v){ try{ if(v === undefined) return localStorage.getItem(k); i
 function storeJSON(k, f){ try{ return JSON.parse(store(k)) || f; }catch(e){ return f; } }
 
 // ---------- data
-const S = {profile:null, food:[], weight:[], health:[], lift:[], weeks:null, summary:null, plan:null, over:{}, goals:{}, daily:{unlocked:'', days:{}}};
+const S = {profile:null, food:[], weight:[], health:[], lift:[], weeks:null, program:null, summary:null, plan:null, over:{}, goals:{}, daily:{unlocked:'', days:{}}};
 let pending = storeJSON('lc.pending', {});            // check-offs not on GitHub yet
 let view = 'today', loadedAt = 0, loadedDay = '', writes = 0;
 const token = () => store('lc.gh.token');
@@ -248,11 +248,11 @@ async function ghUpdate(name, change, message){
 }
 async function load(){
   const before = writes;
-  const [profile, food, weight, health, lift, weeks, summary, plan, over, goals, daily] = await Promise.all([
+  const [profile, food, weight, health, lift, weeks, summary, plan, over, goals, daily, program] = await Promise.all([
     local('profile.json', null), local('food-log.json', []), fresh('weight-log.json', []), local('health-daily.json', []),
     fresh('lift-log.json', []), local('weekly-workouts.json', null), local('weekly-summary.json', null),
-    local('training-plan.json', null), local('daily-overrides.json', {}), local('goals.json', {}), fresh('daily-log.json', {unlocked:'', days:{}})]);
-  Object.assign(S, {profile, food, health, weeks, plan, over, goals});
+    local('training-plan.json', null), local('daily-overrides.json', {}), local('goals.json', {}), fresh('daily-log.json', {unlocked:'', days:{}}), local('lift-program.json', null)]);
+  Object.assign(S, {profile, food, health, weeks, plan, over, goals, program});
   if(before === writes) Object.assign(S, {weight, lift, daily});   // a save finished meanwhile: keep the newer copy
   S.daily.days = S.daily.days || {};
   S.summary = summary && summary.weeks ? summary.weeks[summary.latest_week_start] : null;
@@ -434,11 +434,18 @@ function pendingSets(s, d){
   return out;
 }
 const panel = (id, title, body) => `<details data-panel="${id}"${openPanels.has(id) ? ' open' : ''}><summary>${title}${CHEV}</summary><div class="body sec">${body}</div></details>`;
+function fullPlan(){                                 // every week to race day, from lift-program.json
+  const P = S.program; if(!P || !P.weeks || !P.race || today() > P.race.date) return '';
+  const run = x => [1, x.push_run_mi, x.pull_run_mi], rows = P.weeks.map((x, i) => { const a = add(P.start_date, i * 7), skip = (x.skip || []).includes('legs'), r = run(x);
+    return `<div style="margin-bottom:12px${today() >= a && today() <= add(a, 6) ? ';color:#fff' : ''}">Week ${x.week}, ${md(a)}: ${esc(x.theme)}<div class="sm">Runs: ${skip ? '' : `legs ${r[0]}, `}push ${r[1]}, pull ${r[2]}${x.long_run_mi ? `, long ${x.long_run_mi}` : ''} mi. Swim ${num(x.swim_yd)} yd. Bike ${x.bike_min} min${x.run_after_bike_mi ? ` + ${x.run_after_bike_mi} mi run` : ''}.</div></div>`; }).join('');
+  return panel('fullplan', `Full plan to ${md(P.race.date)}`, `${rows}<div>${fmt(P.race.date, {weekday:'long', month:'long', day:'numeric'})}: ${esc(P.race.name)}</div>`);
+}
 function panels(w){
   const recent = [...S.health].filter(h => h.workouts && h.workouts.length).slice(-8).reverse().flatMap(h => h.workouts.map(x => `<div>${md(h.date)}: ${esc(x.type.replace(/([a-z])([A-Z])/g, '$1 $2'))}${x.minutes ? `, ${x.minutes} min` : ''}${x.kcal ? `, ${num(Math.round(x.kcal))} cal` : ''}</div>`)).join('');
   const m = w && w.maxes_lb;
   return `<section class="g card" style="padding:4px 20px">
     ${w && w.rules ? panel('rules', 'Rules for this week', `<ul>${w.rules.map(r => `<li>${esc(r)}</li>`).join('')}</ul>`) : ''}
+    ${fullPlan()}
     ${m ? panel('maxes', 'Current maxes', `Squat ${m.squat}, bench ${m.bench}, deadlift ${m.deadlift}, overhead press ${m.ohp}, incline ${m.incline} lb`) : ''}
     ${recent ? panel('recent', 'Recent workouts from Strava', recent) : ''}
     ${S.summary && S.summary.text ? panel('share', 'Weekly summary to share', `<div class="share">${esc(S.summary.text)}</div><div class="two">${navigator.share ? '<button class="pill" data-act="share">Share</button>' : ''}<button class="pill" data-act="copy">Copy text</button></div><div id="shareMsg" role="status"></div>`) : ''}

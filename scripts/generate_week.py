@@ -1,128 +1,162 @@
-"""Generate next week's 4 lifting sessions and write data/weekly-workouts.json.
+"""Build this week's and next week's training into data/weekly-workouts.json.
 
-Runs every Saturday night (GitHub Action). The target week is the one that
-contains "tomorrow" in America/Chicago, so a Saturday-night run builds the week
-that starts on Sunday.
+Runs every Saturday night (GitHub Action). The target week is the one that contains
+"tomorrow" in America/Chicago. The week after it is built too, so a late job never
+leaves the dashboard empty on Sunday morning.
 
-Workouts come from data/squatober-library.json. data/lift-program.json holds an
-8-week block_template: each week has 4 slots, and each slot lists library ids.
-Block 1 uses the first id in every slot, block 2 the second, and so on (wrapping
-around), so each block gets different Squatober workouts. Week 8 is peaking week
-and its last session is max day. Blocks roll on automatically.
+data/lift-program.json holds the 25-week plan: push/pull/legs, warm-up runs, one swim,
+one bike and (from week 14) a Saturday long run. Weights come from maxes_lb, replaced by
+any newer "New 1RM" saved on the dashboard. Weeks marked "locked" are left alone.
 
 Usage: python scripts/generate_week.py [--date YYYY-MM-DD]
-  --date: build the week containing this date instead.
 """
-import argparse, json, math, re
+import argparse, json, math
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
-ROOT = Path(__file__).resolve().parent.parent
-PROGRAM = ROOT / "data" / "lift-program.json"
-OUT = ROOT / "data" / "weekly-workouts.json"
-TOKEN = re.compile(r"\{(squat|bench|deadlift|ohp|incline):(\d+(?:\.\d+)?)\}")
+DATA = Path(__file__).resolve().parent.parent / "data"
+OUT = DATA / "weekly-workouts.json"
+NAMES = {"squat": "Back squat", "bench": "Bench press", "deadlift": "Deadlift"}
+REST = {"squat": "2.5 min", "bench": "2 min", "deadlift": "2.5 min"}
 
 
 def round_to(x, step):
     return int(math.floor(x / step + 0.5) * step)
 
 
-def fill(text, maxes, step):
-    """Turn tokens like {bench:40} into a weight, e.g. "90 lb"."""
-    return TOKEN.sub(lambda m: f"{round_to(maxes[m.group(1)] * float(m.group(2)) / 100, step)} lb", text)
+def mi(x):
+    return f"{x:g} {'mile' if x == 1 else 'miles'}"
 
 
-def block_position(program, week_start):
-    """Return (block number starting at 1, week within block starting at 1), or None before the start."""
-    start = date.fromisoformat(program["start_date"])
-    n = (week_start - start).days // 7
-    if n < 0:
-        return None
-    total = program["weeks_total"]
-    return n // total + 1, n % total + 1
+def current_maxes(program, lift_log):
+    maxes = dict(program["maxes_lb"])
+    for e in sorted(lift_log, key=lambda e: e.get("date", "")):
+        lift, _, record = e.get("exercise", "").partition(" — ")
+        if record == "new 1rm" and lift in maxes and e.get("value") and e["date"] > program["maxes_as_of"]:
+            maxes[lift] = e["value"]
+    return maxes
 
 
-def build_session(sid, wid, workout, maxes, step):
-    mains = []
-    for b in workout["main"]:
-        rows = []
-        for r in b["rows"]:
-            lb = round_to(maxes[b["lift"]] * r["pct"] / 100, step) if r.get("pct") is not None else None
-            rows.append({**r, "lb": lb})
-        m = {**b, "rows": rows, "max_lb": maxes[b["lift"]]}
-        if "note" in m:
-            m["note"] = fill(m["note"], maxes, step)
-        mains.append(m)
-    items = lambda xs: [{"name": fill(a["name"], maxes, step), "scheme": fill(a["scheme"], maxes, step)} for a in xs]
-    s = {"id": sid, "workout_id": wid, "title": f"Session {sid} — {workout['name']}",
-         "focus": f"{workout['focus']} · Squatober {workout['source']}",
-         "warmup": workout.get("warmup", ""), "main": mains,
-         "accessories": items(workout["accessories"]), "finisher": items(workout["finisher"])}
-    if workout.get("note"):
-        s["note"] = workout["note"]
-    return s
+def main_lift(lift, wk, maxes, step):
+    row = lambda sets, reps, pct, **kw: {"sets": sets, "reps": reps, "pct": pct, **kw,
+                                         "lb": None if pct is None else round_to(maxes[lift] * pct / 100, step)}
+    b = {"name": NAMES[lift], "lift": lift, "rest": REST[lift], "max_lb": maxes[lift]}
+    if wk.get("test"):
+        b["name"] += " — MAX TEST"
+        b["rest"] = "2 min (ramp), 3 min (attempts)"
+        b["rows"] = [row(1, r, p, label="Ramp") for r, p in ((5, 50), (3, 67), (2, 82), (1, 93), (1, 100))]
+        b["rows"].append(row("Until it slows", 1, None, label="Attempts"))
+        b["note"] = "Add 5 lb per single and stop when one grinds. Use a spotter or safeties."
+        b["record"] = "New 1RM"
+    else:
+        m = wk["main"]
+        sets = max(2, m["sets"] - 1) if lift == "deadlift" else m["sets"]
+        b["rows"] = [row(sets, m["reps"], m["pct"])]
+        b["note"] = "Do 2 or 3 lighter sets first. Every rep should be clean, with 1 or 2 left in you."
+    return b
 
 
-def build_week(program, library, week_start):
-    week_end = week_start + timedelta(days=6)
-    total = program["weeks_total"]
-    base = {"week_start": week_start.isoformat(), "week_end": week_end.isoformat(),
+def build_sessions(wk, maxes, step):
+    n = wk["accessory_sets"]
+    item = lambda name, scheme: {"name": name, "scheme": scheme}
+    pull = wk["pull_run_mi"]
+    split = pull > 2  # past 2 miles, only 1 mile goes before deadlifts
+    ohp = {"name": "Overhead press", "lift": "ohp", "rest": "90 s", "max_lb": maxes["ohp"],
+           "rows": [{"sets": n, "reps": 6, "pct": wk["ohp_pct"], "lb": round_to(maxes["ohp"] * wk["ohp_pct"] / 100, step)}]}
+    defs = [
+        ("legs", 1, "Legs", "Monday", "squat", [], 1, [
+            item("Leg press", f"{n} x 10, rest 90 s"),
+            item("Superset: leg curl / calf raise", f"{n} x 10 / {n} x 15, rest 60 s")],
+         [item("Superset: hanging knee raise / side plank", f"{n} x 10 / {n} x 30 s each side")]),
+        ("push", 2, "Push", "Wednesday", "bench", [ohp], wk["push_run_mi"], [
+            item("Superset: incline DB press / lateral raise", f"{n} x 8-10 / {n} x 15, rest 60 s")],
+         [item("Superset: triceps pushdown / dead bug", f"{n} x 12 / {n} x 10 each side")]),
+        ("pull", 3, "Pull", "Friday", "deadlift", [], 1 if split else pull, [
+            item("Strict pull-ups", f"{n} x 5-8, rest 90 s"),
+            item("Superset: chest-supported row / face pull", f"{n} x 8-10 / {n} x 15, rest 60 s")],
+         [item("Superset: DB curl / Pallof press", f"{n} x 10 / {n} x 10 each side")]),
+    ]
+    out = []
+    for key, sid, title, day, lift, extra, run, acc, fin in defs:
+        if key in wk.get("skip", []):
+            continue
+        if wk["week"] == 25:  # keep Friday and Saturday free before the race
+            day = {"push": "Monday", "pull": "Wednesday"}[key]
+        if key == "pull" and split:
+            fin = fin + [item("Rest of your run", f"{mi(pull - 1)}, easy")]
+        out.append({"id": sid, "title": f"Session {sid} — {title}",
+                    "focus": f"Suggested day: {day}. About {35 if wk['week'] > 16 else 45} minutes after the run.",
+                    "warmup": f"Run {mi(run)} on the treadmill at an easy pace.",
+                    "main": [main_lift(lift, wk, maxes, step)] + extra, "accessories": acc, "finisher": fin})
+    return out
+
+
+def build_cardio(wk):
+    swim = f"{wk['swim_yd']:,} yards: {', then '.join(s.replace('x', ' x ') for s in wk['swim_sets'])}. Rest 20 to 30 seconds between swims"
+    if 18 <= wk["week"] <= 24:
+        swim += ". Use open water if you can, never alone"
+    bike = f"{wk['bike_min']} minutes, easy to steady"
+    if wk.get("run_after_bike_mi"):
+        bike += f", then run {mi(wk['run_after_bike_mi'])} right away"
+    out = [{"mode": "Swim", "session": swim, "timing": "Suggested day: Tuesday"},
+           {"mode": "Bike", "session": bike, "timing": "Suggested day: Thursday"}]
+    if wk.get("long_run_mi"):
+        out.append({"mode": "Long run", "session": f"{mi(wk['long_run_mi'])} at an easy pace", "timing": "Suggested day: Saturday"})
+    return out
+
+
+def build_rules(wk):
+    w = wk["week"]
+    rules = ["Move days as you need to, but keep squats and deadlifts at least 2 days apart.",
+             "Don't bike the day after legs.",
+             "Accessories: when you hit the top reps in every set, add a little weight next time."]
+    if wk.get("test"):
+        rules.insert(0, "Max week: test one lift on each lifting day and save it in the New 1RM box. New weights start next week.")
+    if w == 14:
+        rules.insert(0, "Food: training is longer now. Ask Claude to add about 200 calories a day, mostly carbs.")
+    if w in (14, 15):
+        rules.insert(0, "Swim check: if you can't swim 800 yards nonstop by April 17, add a second 20 to 30 minute swim each week or race the sprint.")
+    if w == 24:
+        rules.insert(0, "Food: stop dieting until the race. Ask Claude to set maintenance calories.")
+    if w == 25:
+        rules = ["Race is Sunday, June 27. Keep everything short and easy, and rest Friday and Saturday.", "No leg day this week."]
+    return rules
+
+
+def build_week(program, maxes, week_start):
+    base = {"week_start": week_start.isoformat(), "week_end": (week_start + timedelta(days=6)).isoformat(),
             "generated_at": datetime.now(timezone.utc).isoformat(timespec="seconds")}
-    end = program.get("program_end")
-    if end and week_start > date.fromisoformat(end):
-        base.update({"week": 0, "status": "outside_block",
-                     "message": "Block finished. Send Claude your new maxes to build the next block."})
-        return base
-    pos = block_position(program, week_start)
-    if pos is None:
-        base.update({"week": 0, "status": "outside_block", "message": "Block has not started yet."})
-        return base
-    block, idx = pos
-    tpl = next(w for w in program["block_template"] if w["week"] == idx)
-    maxes, step = program["maxes_lb"], program.get("round_to_lb", 5)
-    sessions = []
-    for sid, slot in enumerate(tpl["slots"], start=1):
-        wid = slot[(block - 1) % len(slot)]
-        sessions.append(build_session(sid, wid, library[wid], maxes, step))
-    base.update({"block": block, "week": idx, "weeks_total": total, "theme": tpl["theme"], "status": "active",
-                 "maxes_lb": maxes, "rules": program["rules"],
-                 "conditioning": program["conditioning"], "sessions": sessions})
-    return base
+    n = (week_start - date.fromisoformat(program["start_date"])).days // 7 + 1
+    if not 1 <= n <= program["weeks_total"]:
+        race = program["race"]
+        msg = f"Race day: {race['name']}. Good luck!" if week_start.isoformat() == race["date"] else "Plan finished. Ask Claude to build the next one."
+        return {**base, "week": 0, "status": "outside_block", "message": msg}
+    wk = program["weeks"][n - 1]
+    return {**base, "week": n, "weeks_total": program["weeks_total"], "theme": wk["theme"], "status": "active",
+            "maxes_lb": maxes, "rules": build_rules(wk), "conditioning": build_cardio(wk),
+            "sessions": build_sessions(wk, maxes, program["round_to_lb"])}
 
 
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--date")
     args = ap.parse_args()
-    program = json.loads(PROGRAM.read_text())
-    library = json.loads((ROOT / program["library"]).read_text())["workouts"]
-    if args.date:
-        target = date.fromisoformat(args.date)
-    else:
-        target = datetime.now(ZoneInfo(program.get("timezone", "America/Chicago"))).date() + timedelta(days=1)
-    week_start = target - timedelta(days=(target.weekday() + 1) % 7)  # back to Sunday
-
-    if week_start < date.fromisoformat(program["rotation_start"]):
-        print(f"{week_start} is before rotation_start ({program['rotation_start']}); "
-              "those weeks belong to the old program. Nothing written.")
-        return
-
+    program = json.loads((DATA / "lift-program.json").read_text())
+    maxes = current_maxes(program, json.loads((DATA / "lift-log.json").read_text()))
+    target = date.fromisoformat(args.date) if args.date else datetime.now(ZoneInfo(program["timezone"])).date() + timedelta(days=1)
+    first = target - timedelta(days=(target.weekday() + 1) % 7)  # back to Sunday
     out = json.loads(OUT.read_text()) if OUT.exists() else {"weeks": {}}
-    existing = out["weeks"].get(week_start.isoformat())
-    if existing and existing.get("locked"):
-        out["latest_week_start"] = week_start.isoformat()
-        OUT.write_text(json.dumps(out, indent=1, ensure_ascii=False) + "\n")
-        print(f"{week_start} is a hand-built (locked) week; left as is.")
-        return
+    for start in (first, first + timedelta(days=7)):
+        key = start.isoformat()
+        if start < date.fromisoformat(program["start_date"]) or out["weeks"].get(key, {}).get("locked"):
+            print(f"{key}: left as is.")
+            continue
+        out["weeks"][key] = w = build_week(program, maxes, start)
+        print(f"{key}: week {w['week']}, {w.get('theme', w.get('message'))}")
     out["program"] = program["name"]
-    out["weeks"][week_start.isoformat()] = build_week(program, library, week_start)
-    out["latest_week_start"] = week_start.isoformat()
+    out["latest_week_start"] = first.isoformat()
     OUT.write_text(json.dumps(out, indent=1, ensure_ascii=False) + "\n")
-    w = out["weeks"][week_start.isoformat()]
-    names = ", ".join(s["title"].split("— ", 1)[1] for s in w.get("sessions", []))
-    print(f"Wrote block {w.get('block')} week {w['week']} ({w['week_start']} to {w['week_end']}): "
-          f"{w.get('theme', w.get('status'))} — {names}")
 
 
 if __name__ == "__main__":

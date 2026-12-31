@@ -46,11 +46,9 @@ def fmt_range(a, b):
     return f"{a:%b} {a.day}–{b:%b} {b.day}"
 
 
-def summarize(program, lift_log, food_log, health, profile, week_start):
+def summarize(program, plan_week, lift_log, food_log, health, profile, week_start):
     week_end = week_start + timedelta(days=6)
-    start = date.fromisoformat(program["start_date"])
-    total = program["weeks_total"]
-    idx = (week_start - start).days // 7 % total + 1  # week within the current block; blocks repeat
+    idx, total, planned = plan_week["week"], plan_week["weeks_total"], len(plan_week["sessions"])
     in_week = lambda d: week_start.isoformat() <= d <= week_end.isoformat()
 
     lifts = [e for e in lift_log if in_week(e.get("date", "")) and e.get("weight_lb") and e.get("reps")]
@@ -60,7 +58,7 @@ def summarize(program, lift_log, food_log, health, profile, week_start):
     workouts = len(sessions) if sessions else len({e["date"] for e in lifts})
 
     # Best lift = main-lift set with the highest estimated 1RM relative to that lift's max.
-    maxes = program["maxes_lb"]
+    maxes = plan_week["maxes_lb"]
     best = None
     for e in lifts:
         ex = e["exercise"]
@@ -98,10 +96,11 @@ def summarize(program, lift_log, food_log, health, profile, week_start):
                 n_est += 1
     kcal_total = round(kcal_total)
 
-    weeks_left = max(total - idx, 0)
+    next_sunday = week_end + timedelta(days=1)  # the day the summary goes out
+    weeks_left = max((date.fromisoformat(program["race"]["date"]) - next_sunday).days // 7, 0)
     lines = ["💪 Welcome to Adam's Weekly Workout Summary!",
              f"Week {idx} of {total} · {fmt_range(week_start, week_end)}", ""]
-    lines.append(f"✅ Workouts: {workouts} of 4")
+    lines.append(f"✅ Workouts: {workouts} of {planned}")
     if best:
         sets = f" ({best['sets']} sets)" if best["sets"] > 1 else ""
         lines.append(f"🔥 Best lift: {MAIN_LIFTS[best['exercise']]} {best['weight_lb']} × {best['reps']}{sets}")
@@ -119,17 +118,15 @@ def summarize(program, lift_log, food_log, health, profile, week_start):
     else:
         lines.append("🥩 Avg protein: no food logged this week")
     if weeks_left > 1:
-        lines.append(f"⏳ {weeks_left} weeks until max-out day")
+        lines.append(f"⏳ {weeks_left} weeks until race day")
     elif weeks_left == 1:
-        lines.append("⏳ 1 week until max-out day")
-    else:
-        lines.append("🎯 Max-out day is next!")
+        lines.append("🏁 1 week until race day")
     lines += ["", "See you next week 🫡", "", "— Delivered by Claude"]
 
     return {"week_start": week_start.isoformat(), "week_end": week_end.isoformat(), "week": idx,
             "weeks_total": total, "workouts": workouts, "best_lift": best,
             "avg_protein_g": avg_protein, "protein_goal_g": protein_goal, "protein_days_logged": days_logged,
-            "weeks_until_max": weeks_left,
+            "weeks_until_race": weeks_left,
             "kcal_burned": kcal_total, "strava_activities": n_acts, "kcal_estimated_activities": n_est,
             "generated_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
             "text": "\n".join(lines)}
@@ -145,12 +142,12 @@ def main():
     else:
         tomorrow = datetime.now(ZoneInfo(program.get("timezone", "America/Chicago"))).date() + timedelta(days=1)
         ws = tomorrow - timedelta(days=(tomorrow.weekday() + 1) % 7) - timedelta(days=7)
-    start = date.fromisoformat(program["start_date"])
-    if (ws - start).days < 0:
-        print(f"{ws} is before the program started; no summary written.")
+    plan_week = load("weekly-workouts.json", {"weeks": {}})["weeks"].get(ws.isoformat(), {})
+    if plan_week.get("status") != "active":
+        print(f"{ws} has no training plan; no summary written.")
         TXT.unlink(missing_ok=True)  # don't let the Shortcut resend an old week
         return
-    s = summarize(program, load("lift-log.json", []), load("food-log.json", []), load("health-daily.json", []), load("profile.json", None), ws)
+    s = summarize(program, plan_week, load("lift-log.json", []), load("food-log.json", []), load("health-daily.json", []), load("profile.json", None), ws)
     out = load("weekly-summary.json", {"weeks": {}})
     out["weeks"][s["week_start"]] = s
     out["latest_week_start"] = s["week_start"]

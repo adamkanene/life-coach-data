@@ -1,213 +1,550 @@
 {
- "name": "Squatober rotation, 4 days a week",
- "start_date": "2026-11-01",
- "weeks_total": 9,
+ "name": "Push, pull, legs + Olympic triathlon",
+ "start_date": "2027-01-03",
+ "weeks_total": 25,
+ "program_end": "2027-06-26",
+ "race": {
+  "name": "St. Louis Triathlon, Olympic distance",
+  "date": "2027-06-27",
+  "swim_yd": 1760,
+  "bike_mi": 24.8,
+  "run_mi": 6.2,
+  "note": "Not registered yet. Distances are from the 2026 race."
+ },
  "timezone": "America/Chicago",
  "round_to_lb": 5,
  "maxes_lb": {
-  "squat": 295,
+  "squat": 305,
   "bench": 225,
   "deadlift": 315,
   "ohp": 130,
   "incline": 185
  },
- "maxes_note": "OHP set to 130 (95% of 135) because that max is uncertain.",
+ "maxes_as_of": "2026-12-31",
+ "maxes_note": "Squat and bench tested Dec 30, 2026. Deadlift 315 is from Nov 2026 (not retested). OHP 130 is a guess. New 1RMs saved on the dashboard after maxes_as_of replace these automatically.",
  "library": "data/squatober-library.json",
- "rotation_start": "2026-12-13",
- "rotation_note": "Weeks 8-9 (Dec 20 - Jan 2) were hand-built as 3-day push/pull/legs weeks, with week 9 as max week; they are marked locked in weekly-workouts.json and the generator leaves them alone. The program ends after program_end; the block_template below (squat every session) is NOT what Adam wants going forward — he borrows Squatober set/rep/% formats for his own split, he isn't doing Squatober. Rebuild the template for the next block.",
- "rules": [
-  "Do the sessions in order: 1, 2, 3, 4. Finish all four before the next week starts.",
-  "Every session has squats, like Squatober. Lift no more than 3 days in a row.",
-  "Use the rest times listed with each lift.",
-  "% is of the training max below. Front squat % is of your back squat max.",
-  "Timed tests and max day: record your result in the box under the lift."
- ],
- "conditioning": [
-  {
-   "mode": "Swim",
-   "session": "20–30 min technique + easy aerobic sets",
-   "timing": "Day after a heavy or test session"
-  },
-  {
-   "mode": "Bike",
-   "session": "30–45 min zone 2, or intervals",
-   "timing": "Intervals at least 24 h before a heavy or test session"
-  },
-  {
-   "mode": "Run",
-   "session": "20–30 min easy",
-   "timing": "Not the day before a heavy or test session"
-  }
- ],
- "block_template": [
+ "weeks": [
   {
    "week": 1,
    "theme": "Settle in",
-   "slots": [
-    [
-     "aftermath",
-     "hangover"
-    ],
-    [
-     "bending_in_a_polo"
-    ],
-    [
-     "tree_trunk_thighs"
-    ],
-    [
-     "regroup_reload"
-    ]
-   ]
+   "push_run_mi": 1,
+   "pull_run_mi": 1,
+   "swim_sets": [
+    "200",
+    "4x100",
+    "4x50"
+   ],
+   "swim_yd": 800,
+   "bike_min": 30,
+   "main": {
+    "sets": 4,
+    "reps": 5,
+    "pct": 70
+   },
+   "ohp_pct": 70,
+   "accessory_sets": 3
   },
   {
    "week": 2,
    "theme": "Volume",
-   "slots": [
-    [
-     "for_those_about_to_squat",
-     "seesaw_2024"
-    ],
-    [
-     "business_friday"
-    ],
-    [
-     "tempo_tuesday",
-     "got_supps"
-    ],
-    [
-     "cool_down_biscuits"
-    ]
-   ]
+   "push_run_mi": 1.25,
+   "pull_run_mi": 1,
+   "swim_sets": [
+    "200",
+    "5x100",
+    "4x50"
+   ],
+   "swim_yd": 900,
+   "bike_min": 30,
+   "main": {
+    "sets": 4,
+    "reps": 5,
+    "pct": 75
+   },
+   "ohp_pct": 70,
+   "accessory_sets": 3
   },
   {
    "week": 3,
-   "theme": "Mix it up",
-   "slots": [
-    [
-     "deep_end_diving",
-     "make_up_your_mind"
-    ],
-    [
-     "double_coupon_day",
-     "forgotten_reps"
-    ],
-    [
-     "farm_strong",
-     "double_coupon_strong"
-    ],
-    [
-     "hard_hat"
-    ]
-   ]
+   "theme": "Build",
+   "push_run_mi": 1.25,
+   "pull_run_mi": 1.25,
+   "swim_sets": [
+    "200",
+    "3x200",
+    "2x50"
+   ],
+   "swim_yd": 900,
+   "bike_min": 35,
+   "main": {
+    "sets": 4,
+    "reps": 4,
+    "pct": 80
+   },
+   "ohp_pct": 72.5,
+   "accessory_sets": 3
   },
   {
    "week": 4,
-   "theme": "Build",
-   "slots": [
-    [
-     "countdown",
-     "merry_go_round"
-    ],
-    [
-     "polo_pump_party",
-     "abc"
-    ],
-    [
-     "stairway_2024",
-     "at_your_discretion"
-    ],
-    [
-     "carry_on"
-    ]
-   ]
+   "theme": "Easy week",
+   "push_run_mi": 1.5,
+   "pull_run_mi": 1.25,
+   "swim_sets": [
+    "200",
+    "2x200",
+    "4x50"
+   ],
+   "swim_yd": 800,
+   "bike_min": 35,
+   "main": {
+    "sets": 3,
+    "reps": 5,
+    "pct": 65
+   },
+   "ohp_pct": 65,
+   "accessory_sets": 2
   },
   {
    "week": 5,
-   "theme": "SeeSaw + top single",
-   "slots": [
-    [
-     "seesaw_2026",
-     "seesaw_2025"
-    ],
-    [
-     "simple_and_strong",
-     "dead_and_breakfast"
-    ],
-    [
-     "temperature_check",
-     "move_weights_with_intent"
-    ],
-    [
-     "thighs_and_wings"
-    ]
-   ]
+   "theme": "Heavy triples",
+   "push_run_mi": 1.5,
+   "pull_run_mi": 1.5,
+   "swim_sets": [
+    "250",
+    "3x200",
+    "4x50"
+   ],
+   "swim_yd": 1050,
+   "bike_min": 40,
+   "main": {
+    "sets": 5,
+    "reps": 3,
+    "pct": 82.5
+   },
+   "ohp_pct": 72.5,
+   "accessory_sets": 3
   },
   {
    "week": 6,
-   "theme": "Waves + Pressure Cooker",
-   "slots": [
-    [
-     "riding_waves",
-     "stairway_2025"
-    ],
-    [
-     "country_strong"
-    ],
-    [
-     "pressure_cooker_2025",
-     "two_part_pressure_cooker",
-     "pressure_cooker_2024a"
-    ],
-    [
-     "feel_good_friday"
-    ]
-   ]
+   "theme": "Heavy doubles",
+   "push_run_mi": 1.75,
+   "pull_run_mi": 1.5,
+   "swim_sets": [
+    "300",
+    "3x200",
+    "4x50"
+   ],
+   "swim_yd": 1100,
+   "bike_min": 45,
+   "main": {
+    "sets": 4,
+    "reps": 2,
+    "pct": 87.5
+   },
+   "ohp_pct": 75,
+   "accessory_sets": 3
   },
   {
    "week": 7,
-   "theme": "Top end + rematch",
-   "slots": [
-    [
-     "dress_rehearsal",
-     "stairway_2026"
-    ],
-    [
-     "chicken_noodle_soup",
-     "frozen_deep_basement"
-    ],
-    [
-     "rematch_2025",
-     "rematch_2026",
-     "pressure_cooker_2024b"
-    ],
-    [
-     "minimum_effective_dose",
-     "cruise_control"
-    ]
-   ]
+   "theme": "Light week",
+   "push_run_mi": 1.75,
+   "pull_run_mi": 1.75,
+   "swim_sets": [
+    "300",
+    "2x300",
+    "4x50"
+   ],
+   "swim_yd": 1100,
+   "bike_min": 45,
+   "main": {
+    "sets": 3,
+    "reps": 3,
+    "pct": 70
+   },
+   "ohp_pct": 65,
+   "accessory_sets": 2
   },
   {
    "week": 8,
-   "theme": "Peaking week + max day",
-   "slots": [
-    [
-     "party_prepping",
-     "snappy_strong"
-    ],
-    [
-     "day_before_2026",
-     "day_before_2025"
-    ],
-    [
-     "one_last_get_right",
-     "trickle_charger"
-    ],
-    [
-     "business_party",
-     "pr_party"
-    ]
+   "theme": "Max tests",
+   "push_run_mi": 1,
+   "pull_run_mi": 1,
+   "swim_sets": [
+    "200",
+    "4x50",
+    "200"
+   ],
+   "swim_yd": 600,
+   "bike_min": 30,
+   "test": true,
+   "ohp_pct": 65,
+   "accessory_sets": 2
+  },
+  {
+   "week": 9,
+   "theme": "Settle in",
+   "push_run_mi": 2,
+   "pull_run_mi": 2,
+   "swim_sets": [
+    "200",
+    "400",
+    "4x100",
+    "4x50"
+   ],
+   "swim_yd": 1200,
+   "bike_min": 50,
+   "main": {
+    "sets": 4,
+    "reps": 5,
+    "pct": 70
+   },
+   "ohp_pct": 70,
+   "accessory_sets": 3
+  },
+  {
+   "week": 10,
+   "theme": "Volume",
+   "push_run_mi": 2.25,
+   "pull_run_mi": 2.25,
+   "swim_sets": [
+    "200",
+    "2x400",
+    "4x50"
+   ],
+   "swim_yd": 1200,
+   "bike_min": 55,
+   "main": {
+    "sets": 4,
+    "reps": 5,
+    "pct": 75
+   },
+   "ohp_pct": 70,
+   "accessory_sets": 3
+  },
+  {
+   "week": 11,
+   "theme": "Build",
+   "push_run_mi": 2.5,
+   "pull_run_mi": 2.5,
+   "swim_sets": [
+    "200",
+    "500",
+    "4x100",
+    "4x50"
+   ],
+   "swim_yd": 1300,
+   "bike_min": 60,
+   "main": {
+    "sets": 4,
+    "reps": 4,
+    "pct": 80
+   },
+   "ohp_pct": 72.5,
+   "accessory_sets": 3
+  },
+  {
+   "week": 12,
+   "theme": "Easy week",
+   "push_run_mi": 2.75,
+   "pull_run_mi": 2.75,
+   "swim_sets": [
+    "200",
+    "500",
+    "2x300",
+    "4x50"
+   ],
+   "swim_yd": 1500,
+   "bike_min": 65,
+   "main": {
+    "sets": 3,
+    "reps": 5,
+    "pct": 65
+   },
+   "ohp_pct": 65,
+   "accessory_sets": 2
+  },
+  {
+   "week": 13,
+   "theme": "Heavy triples",
+   "push_run_mi": 3,
+   "pull_run_mi": 3,
+   "swim_sets": [
+    "200",
+    "600",
+    "4x150",
+    "4x50"
+   ],
+   "swim_yd": 1600,
+   "bike_min": 70,
+   "main": {
+    "sets": 5,
+    "reps": 3,
+    "pct": 82.5
+   },
+   "ohp_pct": 72.5,
+   "accessory_sets": 3
+  },
+  {
+   "week": 14,
+   "theme": "Heavy doubles",
+   "push_run_mi": 2.5,
+   "pull_run_mi": 1,
+   "swim_sets": [
+    "200",
+    "800",
+    "4x100",
+    "4x50"
+   ],
+   "swim_yd": 1600,
+   "bike_min": 75,
+   "main": {
+    "sets": 4,
+    "reps": 2,
+    "pct": 87.5
+   },
+   "ohp_pct": 75,
+   "accessory_sets": 3,
+   "long_run_mi": 3
+  },
+  {
+   "week": 15,
+   "theme": "Light week",
+   "push_run_mi": 2.5,
+   "pull_run_mi": 1,
+   "swim_sets": [
+    "200",
+    "800",
+    "3x200",
+    "4x50"
+   ],
+   "swim_yd": 1800,
+   "bike_min": 80,
+   "main": {
+    "sets": 3,
+    "reps": 3,
+    "pct": 70
+   },
+   "ohp_pct": 65,
+   "accessory_sets": 2,
+   "long_run_mi": 3.5
+  },
+  {
+   "week": 16,
+   "theme": "Max tests",
+   "push_run_mi": 1,
+   "pull_run_mi": 1,
+   "swim_sets": [
+    "200",
+    "6x100",
+    "200"
+   ],
+   "swim_yd": 1000,
+   "bike_min": 45,
+   "test": true,
+   "ohp_pct": 65,
+   "accessory_sets": 2,
+   "long_run_mi": 2
+  },
+  {
+   "week": 17,
+   "theme": "Race build",
+   "push_run_mi": 1.5,
+   "pull_run_mi": 1,
+   "swim_sets": [
+    "200",
+    "1000",
+    "4x100",
+    "4x50"
+   ],
+   "swim_yd": 1800,
+   "bike_min": 80,
+   "main": {
+    "sets": 3,
+    "reps": 5,
+    "pct": 70
+   },
+   "ohp_pct": 70,
+   "accessory_sets": 2,
+   "run_after_bike_mi": 1,
+   "long_run_mi": 4
+  },
+  {
+   "week": 18,
+   "theme": "Race build",
+   "push_run_mi": 1.5,
+   "pull_run_mi": 1,
+   "swim_sets": [
+    "200",
+    "1100",
+    "4x100",
+    "4x50"
+   ],
+   "swim_yd": 1900,
+   "bike_min": 85,
+   "main": {
+    "sets": 3,
+    "reps": 4,
+    "pct": 77.5
+   },
+   "ohp_pct": 70,
+   "accessory_sets": 2,
+   "run_after_bike_mi": 1,
+   "long_run_mi": 4.5
+  },
+  {
+   "week": 19,
+   "theme": "Race build",
+   "push_run_mi": 1.5,
+   "pull_run_mi": 1,
+   "swim_sets": [
+    "200",
+    "1200",
+    "4x100",
+    "4x50"
+   ],
+   "swim_yd": 2000,
+   "bike_min": 90,
+   "main": {
+    "sets": 3,
+    "reps": 3,
+    "pct": 82.5
+   },
+   "ohp_pct": 70,
+   "accessory_sets": 2,
+   "run_after_bike_mi": 1,
+   "long_run_mi": 5
+  },
+  {
+   "week": 20,
+   "theme": "Easy week",
+   "push_run_mi": 1.5,
+   "pull_run_mi": 1,
+   "swim_sets": [
+    "200",
+    "6x100",
+    "200"
+   ],
+   "swim_yd": 1000,
+   "bike_min": 60,
+   "main": {
+    "sets": 2,
+    "reps": 5,
+    "pct": 65
+   },
+   "ohp_pct": 70,
+   "accessory_sets": 2,
+   "long_run_mi": 3.5
+  },
+  {
+   "week": 21,
+   "theme": "Race build",
+   "push_run_mi": 1.5,
+   "pull_run_mi": 1,
+   "swim_sets": [
+    "200",
+    "1500",
+    "6x50"
+   ],
+   "swim_yd": 2000,
+   "bike_min": 95,
+   "main": {
+    "sets": 3,
+    "reps": 3,
+    "pct": 80
+   },
+   "ohp_pct": 70,
+   "accessory_sets": 2,
+   "run_after_bike_mi": 1,
+   "long_run_mi": 5.5
+  },
+  {
+   "week": 22,
+   "theme": "Biggest week",
+   "push_run_mi": 1.5,
+   "pull_run_mi": 1,
+   "swim_sets": [
+    "200",
+    "1650",
+    "6x50"
+   ],
+   "swim_yd": 2150,
+   "bike_min": 100,
+   "main": {
+    "sets": 3,
+    "reps": 3,
+    "pct": 82.5
+   },
+   "ohp_pct": 70,
+   "accessory_sets": 2,
+   "run_after_bike_mi": 1,
+   "long_run_mi": 6
+  },
+  {
+   "week": 23,
+   "theme": "Race rehearsal",
+   "push_run_mi": 1.5,
+   "pull_run_mi": 1,
+   "swim_sets": [
+    "200",
+    "1760",
+    "4x50"
+   ],
+   "swim_yd": 2160,
+   "bike_min": 90,
+   "main": {
+    "sets": 2,
+    "reps": 3,
+    "pct": 80
+   },
+   "ohp_pct": 70,
+   "accessory_sets": 2,
+   "run_after_bike_mi": 1,
+   "long_run_mi": 6.25
+  },
+  {
+   "week": 24,
+   "theme": "Taper",
+   "push_run_mi": 1,
+   "pull_run_mi": 1,
+   "swim_sets": [
+    "200",
+    "1000",
+    "4x50"
+   ],
+   "swim_yd": 1400,
+   "bike_min": 60,
+   "main": {
+    "sets": 2,
+    "reps": 3,
+    "pct": 70
+   },
+   "ohp_pct": 70,
+   "accessory_sets": 2,
+   "run_after_bike_mi": 1,
+   "long_run_mi": 4
+  },
+  {
+   "week": 25,
+   "theme": "Race week",
+   "push_run_mi": 1,
+   "pull_run_mi": 1,
+   "swim_sets": [
+    "200",
+    "4x50",
+    "200"
+   ],
+   "swim_yd": 600,
+   "bike_min": 30,
+   "main": {
+    "sets": 2,
+    "reps": 3,
+    "pct": 60
+   },
+   "ohp_pct": 60,
+   "accessory_sets": 2,
+   "skip": [
+    "legs"
    ]
   }
- ],
- "program_end": "2027-01-02"
+ ]
 }

@@ -2971,8 +2971,332 @@
      ]
     }
    ]
+  },
+  "2027-01-03": {
+   "week_start": "2027-01-03",
+   "week_end": "2027-01-09",
+   "generated_at": "2026-12-31T16:53:12+00:00",
+   "week": 1,
+   "weeks_total": 25,
+   "theme": "Settle in",
+   "status": "active",
+   "maxes_lb": {
+    "squat": 305,
+    "bench": 225,
+    "deadlift": 315,
+    "ohp": 130,
+    "incline": 185
+   },
+   "rules": [
+    "Move days as you need to, but keep squats and deadlifts at least 2 days apart.",
+    "Don't bike the day after legs.",
+    "Accessories: when you hit the top reps in every set, add a little weight next time."
+   ],
+   "conditioning": [
+    {
+     "mode": "Swim",
+     "session": "800 yards: 200, then 4 x 100, then 4 x 50. Rest 20 to 30 seconds between swims",
+     "timing": "Suggested day: Tuesday"
+    },
+    {
+     "mode": "Bike",
+     "session": "30 minutes, easy to steady",
+     "timing": "Suggested day: Thursday"
+    }
+   ],
+   "sessions": [
+    {
+     "id": 1,
+     "title": "Session 1 — Legs",
+     "focus": "Suggested day: Monday. About 45 minutes after the run.",
+     "warmup": "Run 1 mile on the treadmill at an easy pace.",
+     "main": [
+      {
+       "name": "Back squat",
+       "lift": "squat",
+       "rest": "2.5 min",
+       "max_lb": 305,
+       "rows": [
+        {
+         "sets": 4,
+         "reps": 5,
+         "pct": 70,
+         "lb": 215
+        }
+       ],
+       "note": "Do 2 or 3 lighter sets first. Every rep should be clean, with 1 or 2 left in you."
+      }
+     ],
+     "accessories": [
+      {
+       "name": "Leg press",
+       "scheme": "3 x 10, rest 90 s"
+      },
+      {
+       "name": "Superset: leg curl / calf raise",
+       "scheme": "3 x 10 / 3 x 15, rest 60 s"
+      }
+     ],
+     "finisher": [
+      {
+       "name": "Superset: hanging knee raise / side plank",
+       "scheme": "3 x 10 / 3 x 30 s each side"
+      }
+     ]
+    },
+    {
+     "id": 2,
+     "title": "Session 2 — Push",
+     "focus": "Suggested day: Wednesday. About 45 minutes after the run.",
+     "warmup": "Run 1 mile on the treadmill at an easy pace.",
+     "main": [
+      {
+       "name": "Bench press",
+       "lift": "bench",
+       "rest": "2 min",
+       "max_lb": 225,
+       "rows": [
+        {
+         "sets": 4,
+         "reps": 5,
+         "pct": 70,
+         "lb": 160
+        }
+       ],
+       "note": "Do 2 or 3 lighter sets first. Every rep should be clean, with 1 or 2 left in you."
+      },
+      {
+       "name": "Overhead press",
+       "lift": "ohp",
+       "rest": "90 s",
+       "max_lb": 130,
+       "rows": [
+        {
+         "sets": 3,
+         "reps": 6,
+         "pct": 70,
+         "lb": 90
+        }
+       ]
+      }
+     ],
+     "accessories": [
+      {
+       "name": "Superset: incline DB press / lateral raise",
+       "scheme": "3 x 8-10 / 3 x 15, rest 60 s"
+      }
+     ],
+     "finisher": [
+      {
+       "name": "Superset: triceps pushdown / dead bug",
+       "scheme": "3 x 12 / 3 x 10 each side"
+      }
+     ]
+    },
+    {
+     "id": 3,
+     "title": "Session 3 — Pull",
+     "focus": "Suggested day: Friday. About 45 minutes after the run.",
+     "warmup": "Run 1 mile on the treadmill at an easy pace.",
+     "main": [
+      {
+       "name": "Deadlift",
+       "lift": "deadlift",
+       "rest": "2.5 min",
+       "max_lb": 315,
+       "rows": [
+        {
+         "sets": 3,
+         "reps": 5,
+         "pct": 70,
+         "lb": 220
+        }
+       ],
+       "note": "Do 2 or 3 lighter sets first. Every rep should be clean, with 1 or 2 left in you."
+      }
+     ],
+     "accessories": [
+      {
+       "name": "Strict pull-ups",
+       "scheme": "3 x 5-8, rest 90 s"
+      },
+      {
+       "name": "Superset: chest-supported row / face pull",
+       "scheme": "3 x 8-10 / 3 x 15, rest 60 s"
+      }
+     ],
+     "finisher": [
+      {
+       "name": "Superset: DB curl / Pallof press",
+       "scheme": "3 x 10 / 3 x 10 each side"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-01-10": {
+   "week_start": "2027-01-10",
+   "week_end": "2027-01-16",
+   "generated_at": "2026-12-31T16:53:12+00:00",
+   "week": 2,
+   "weeks_total": 25,
+   "theme": "Volume",
+   "status": "active",
+   "maxes_lb": {
+    "squat": 305,
+    "bench": 225,
+    "deadlift": 315,
+    "ohp": 130,
+    "incline": 185
+   },
+   "rules": [
+    "Move days as you need to, but keep squats and deadlifts at least 2 days apart.",
+    "Don't bike the day after legs.",
+    "Accessories: when you hit the top reps in every set, add a little weight next time."
+   ],
+   "conditioning": [
+    {
+     "mode": "Swim",
+     "session": "900 yards: 200, then 5 x 100, then 4 x 50. Rest 20 to 30 seconds between swims",
+     "timing": "Suggested day: Tuesday"
+    },
+    {
+     "mode": "Bike",
+     "session": "30 minutes, easy to steady",
+     "timing": "Suggested day: Thursday"
+    }
+   ],
+   "sessions": [
+    {
+     "id": 1,
+     "title": "Session 1 — Legs",
+     "focus": "Suggested day: Monday. About 45 minutes after the run.",
+     "warmup": "Run 1 mile on the treadmill at an easy pace.",
+     "main": [
+      {
+       "name": "Back squat",
+       "lift": "squat",
+       "rest": "2.5 min",
+       "max_lb": 305,
+       "rows": [
+        {
+         "sets": 4,
+         "reps": 5,
+         "pct": 75,
+         "lb": 230
+        }
+       ],
+       "note": "Do 2 or 3 lighter sets first. Every rep should be clean, with 1 or 2 left in you."
+      }
+     ],
+     "accessories": [
+      {
+       "name": "Leg press",
+       "scheme": "3 x 10, rest 90 s"
+      },
+      {
+       "name": "Superset: leg curl / calf raise",
+       "scheme": "3 x 10 / 3 x 15, rest 60 s"
+      }
+     ],
+     "finisher": [
+      {
+       "name": "Superset: hanging knee raise / side plank",
+       "scheme": "3 x 10 / 3 x 30 s each side"
+      }
+     ]
+    },
+    {
+     "id": 2,
+     "title": "Session 2 — Push",
+     "focus": "Suggested day: Wednesday. About 45 minutes after the run.",
+     "warmup": "Run 1.25 miles on the treadmill at an easy pace.",
+     "main": [
+      {
+       "name": "Bench press",
+       "lift": "bench",
+       "rest": "2 min",
+       "max_lb": 225,
+       "rows": [
+        {
+         "sets": 4,
+         "reps": 5,
+         "pct": 75,
+         "lb": 170
+        }
+       ],
+       "note": "Do 2 or 3 lighter sets first. Every rep should be clean, with 1 or 2 left in you."
+      },
+      {
+       "name": "Overhead press",
+       "lift": "ohp",
+       "rest": "90 s",
+       "max_lb": 130,
+       "rows": [
+        {
+         "sets": 3,
+         "reps": 6,
+         "pct": 70,
+         "lb": 90
+        }
+       ]
+      }
+     ],
+     "accessories": [
+      {
+       "name": "Superset: incline DB press / lateral raise",
+       "scheme": "3 x 8-10 / 3 x 15, rest 60 s"
+      }
+     ],
+     "finisher": [
+      {
+       "name": "Superset: triceps pushdown / dead bug",
+       "scheme": "3 x 12 / 3 x 10 each side"
+      }
+     ]
+    },
+    {
+     "id": 3,
+     "title": "Session 3 — Pull",
+     "focus": "Suggested day: Friday. About 45 minutes after the run.",
+     "warmup": "Run 1 mile on the treadmill at an easy pace.",
+     "main": [
+      {
+       "name": "Deadlift",
+       "lift": "deadlift",
+       "rest": "2.5 min",
+       "max_lb": 315,
+       "rows": [
+        {
+         "sets": 3,
+         "reps": 5,
+         "pct": 75,
+         "lb": 235
+        }
+       ],
+       "note": "Do 2 or 3 lighter sets first. Every rep should be clean, with 1 or 2 left in you."
+      }
+     ],
+     "accessories": [
+      {
+       "name": "Strict pull-ups",
+       "scheme": "3 x 5-8, rest 90 s"
+      },
+      {
+       "name": "Superset: chest-supported row / face pull",
+       "scheme": "3 x 8-10 / 3 x 15, rest 60 s"
+      }
+     ],
+     "finisher": [
+      {
+       "name": "Superset: DB curl / Pallof press",
+       "scheme": "3 x 10 / 3 x 10 each side"
+      }
+     ]
+    }
+   ]
   }
  },
- "program": "Squatober rotation, 4 days a week",
- "latest_week_start": "2026-12-27"
+ "program": "Push, pull, legs + Olympic triathlon",
+ "latest_week_start": "2027-01-03"
 }
