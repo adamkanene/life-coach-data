@@ -20,7 +20,8 @@
       "food": false
     },
     "2026-12-31": {
-      "chores": true
+      "chores": true,
+      "business": true
     }
   }
 }
