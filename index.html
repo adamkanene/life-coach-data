@@ -260,8 +260,9 @@ async function load(){
 }
 
 // ---------- goals
-const phase = () => S.profile && S.profile.phases ? S.profile.phases[S.profile.current_phase] : null;
-const target = () => (phase() && phase().targets) || {kcal:2700, protein_g:160, carbs_g:346, fat_g:75};
+// phase_schedule gives the goals in force on each date, so changing them never re-scores earlier days.
+const phase = (d = today()) => { const p = S.profile; if(!p || !p.phases) return null; const s = (p.phase_schedule || []).filter(x => x.from <= d).sort((a, b) => a.from < b.from ? -1 : 1).at(-1); return p.phases[s ? s.phase : p.current_phase] || null; };
+const target = d => (phase(d) && phase(d).targets) || {kcal:2700, protein_g:160, carbs_g:346, fat_g:75};
 const meals = d => S.food.filter(f => f.date === d);
 const sum = (d, k) => meals(d).reduce((a, f) => a + (Number(f[k]) || 0), 0);
 const strava = d => { const h = S.health.find(x => x.date === d); return h && h.workouts ? h.workouts : []; };
@@ -281,7 +282,7 @@ function restOK(d){
 }
 function mark(d, k){ const p = pending[d]; if(p && k in p) return p[k]; const v = S.daily.days[d]; return v && k in v ? v[k] : undefined; }
 function auto(d, k){
-  if(k === 'food') return sum(d, 'protein_g') >= target().protein_g;
+  if(k === 'food') return sum(d, 'protein_g') >= target(d).protein_g;
   if(k === 'workout') return logged(d) || strava(d).length > 0 || (d < today() && restOK(d));
   return false;
 }
@@ -502,7 +503,7 @@ function viewFood(){
   const t = today(), T = target(), p = Math.round(sum(t, 'protein_g')), pct = Math.min(100, p / T.protein_g * 100);
   const mac = [['Calories','kcal',T.kcal,'','#C9B8FF','#8D6BF0'], ['Carbs','carbs_g',T.carbs_g,' g','#A9CBFF','#3D78F2'], ['Fat','fat_g',T.fat_g,' g','#FFC4E4','#DE4F9E']];
   const cal = foodMode === 'kcal', goal = cal ? T.kcal : T.protein_g, ds = [...Array(14)].map((_, i) => add(t, i - 13)), v = ds.map(d => sum(d, foodMode)), top = Math.max(goal * 1.18, ...v), H = 160, y = x => H - x / top * 140;
-  const hits = v.filter(x => x >= goal).length, any = v.some(x => x > 0), c = cal ? '#A78BFA' : '#FFC94D';
+  const cut = cal && ((phase() || {}).rate_lb_per_wk || 0) < 0, hit = (x, i) => cut ? x > 0 && x <= goal : x >= target(ds[i])[foodMode], hits = v.filter(hit).length, logs = v.filter(x => x > 0).length, any = v.some(x => x > 0), c = cal ? '#A78BFA' : '#FFC94D';
   const list = [...meals(t)].sort((a, b) => String(a.time).localeCompare(String(b.time)));
   const clock = s => { const [h, m] = String(s || '').split(':').map(Number); return isNaN(h) ? '' : `${h % 12 || 12}:${String(m || 0).padStart(2, '0')} ${h < 12 ? 'AM' : 'PM'}`; };
   return `<div class="cols">
@@ -513,9 +514,9 @@ function viewFood(){
     <div class="col"><section class="g card"><h2>Meals today</h2><div class="rows">${list.map(f => `<div class="meal"><div>${esc(f.description)}<div class="sm sec">${clock(f.time)}</div></div><div>${Math.round(f.protein_g || 0)} g<div class="sm sec">${num(f.kcal)} cal</div></div></div>`).join('')}
       <div class="sec" style="font-size:15px;line-height:1.4">${list.length ? 'To add a meal, send Claude a photo or a short description.' : 'Nothing logged yet today. Send Claude a photo or a short description of a meal to add it.'}</div></div></section></div>
     <div class="col"><section class="g card"><div class="top" style="align-items:center"><h2>Last 14 days</h2><div class="seg">${[['protein_g','Protein'],['kcal','Calories']].map(m => `<button data-food="${m[0]}" aria-pressed="${foodMode === m[0]}">${m[1]}</button>`).join('')}</div></div>
-      <svg class="chart" viewBox="0 0 320 190" role="img" aria-label="${cal ? 'Calories' : 'Protein'} for the last 14 days. Goal reached on ${hits}.">${v.map((x, i) => `<rect x="${i * 23.4}" y="${x ? y(x) : H - 3}" width="15" height="${x ? Math.max(3, H - y(x)) : 3}" rx="${x ? 5 : 1.5}" fill="${x ? c : '#fff'}" fill-opacity="${x >= goal ? 1 : x ? .48 : .35}"/>`).join('')}
+      <svg class="chart" viewBox="0 0 320 190" role="img" aria-label="${cal ? 'Calories' : 'Protein'} for the last 14 days. ${cut ? 'At or under the goal' : 'Goal reached'} on ${hits}.">${v.map((x, i) => `<rect x="${i * 23.4}" y="${x ? y(x) : H - 3}" width="15" height="${x ? Math.max(3, H - y(x)) : 3}" rx="${x ? 5 : 1.5}" fill="${x ? c : '#fff'}" fill-opacity="${hit(x, i) ? 1 : x ? .48 : .35}"/>`).join('')}
       <line x1="0" x2="320" y1="${y(goal)}" y2="${y(goal)}" stroke="#fff" stroke-width="1.5" stroke-dasharray="4 5"/><text x="0" y="${y(goal) - 7}">Goal ${num(goal)}${cal ? '' : ' g'}</text><text class="s" x="0" y="186">${md(ds[0])}</text><text class="s" x="320" y="186" text-anchor="end">Today</text></svg>
-      <p style="margin-top:8px">${any ? `Reached the goal ${hits} of 14 days` : 'No food logged in the last 14 days'}</p></section></div></div>`;
+      <p style="margin-top:8px">${any ? cut ? `At or under the goal on ${hits} of ${logs} logged ${logs === 1 ? 'day' : 'days'}` : `Reached the goal ${hits} of 14 days` : 'No food logged in the last 14 days'}</p></section></div></div>`;
 }
 
 // ---------- Progress

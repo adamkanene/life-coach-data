@@ -34,6 +34,12 @@ def keytel_kcal(avg_hr, minutes, weight_lb, age):
     return max(per_min, 0) * minutes
 
 
+def phase_on(profile, day):
+    """Phase in force on a date, from phase_schedule; falls back to current_phase."""
+    past = [s for s in profile.get("phase_schedule", []) if s["from"] <= day]
+    return max(past, key=lambda s: s["from"])["phase"] if past else profile.get("current_phase")
+
+
 def fmt_range(a, b):
     if a.month == b.month:
         return f"{a:%b} {a.day}–{b.day}"
@@ -75,7 +81,7 @@ def summarize(program, lift_log, food_log, health, profile, week_start):
             by_day[f["date"]] = by_day.get(f["date"], 0) + (f.get("protein_g") or 0)
     days_logged = len(by_day)
     avg_protein = round(sum(by_day.values()) / days_logged) if days_logged else None
-    phase = profile.get("current_phase") if profile else None
+    phase = phase_on(profile, week_end.isoformat()) if profile else None
     protein_goal = profile["phases"][phase]["targets"]["protein_g"] if phase else None
 
     # Calories burned = Strava activities this week; HR estimate only where Strava has none.

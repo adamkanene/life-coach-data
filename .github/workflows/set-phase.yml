@@ -1,0 +1,32 @@
+name: Set nutrition phase
+
+# Shortly after midnight Central on January 3, with two backup runs before 8 AM.
+# To schedule another change, add it to phase_schedule in data/profile.json and a date here.
+on:
+  schedule:
+    - cron: '10 6 3 1 *'
+    - cron: '10 8 3 1 *'
+    - cron: '10 11 3 1 *'
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+jobs:
+  set-phase:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python scripts/set_phase.py
+      - name: Commit and push if changed
+        run: |
+          if git diff --quiet -- data/profile.json; then echo "No change."; exit 0; fi
+          git config user.name "phase-bot"
+          git config user.email "phase-bot@users.noreply.github.com"
+          git add data/profile.json
+          git commit -m "Switch to the scheduled nutrition phase"
+          git pull --rebase origin main
+          git push
