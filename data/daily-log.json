@@ -18,6 +18,9 @@
       "business": true,
       "workout": true,
       "food": false
+    },
+    "2026-12-31": {
+      "chores": true
     }
   }
 }
