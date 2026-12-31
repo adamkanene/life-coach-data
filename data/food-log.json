@@ -748,5 +748,15 @@
     "carbs_g": 88,
     "fat_g": 26,
     "source": "restaurant-nutrition-info"
+  },
+  {
+    "date": "2026-12-30",
+    "time": "21:12",
+    "description": "2 fried chicken wings",
+    "kcal": 320,
+    "protein_g": 20,
+    "carbs_g": 10,
+    "fat_g": 22,
+    "source": "claude-estimate"
   }
 ]
