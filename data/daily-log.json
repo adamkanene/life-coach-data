@@ -17,7 +17,7 @@
       "chores": true,
       "business": true,
       "workout": true,
-      "food": true
+      "food": false
     }
   }
 }
