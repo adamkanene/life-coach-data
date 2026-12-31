@@ -16,7 +16,8 @@
       "creative": true,
       "chores": true,
       "business": true,
-      "workout": true
+      "workout": true,
+      "food": true
     }
   }
 }
