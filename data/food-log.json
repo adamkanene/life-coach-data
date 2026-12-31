@@ -768,5 +768,15 @@
     "carbs_g": 5,
     "fat_g": 13,
     "source": "claude-estimate"
+  },
+  {
+    "date": "2026-12-31",
+    "time": "11:07",
+    "description": "3/8 of a Tombstone cheese pizza (assumed 12 inch)",
+    "kcal": 560,
+    "protein_g": 25,
+    "carbs_g": 63,
+    "fat_g": 23,
+    "source": "claude-estimate"
   }
 ]
