@@ -1,5 +1,5 @@
 {
-  "unlocked": "2026-12-29 2026-12-30 2026-12-31",
+  "unlocked": "2026-12-29 2026-12-30 2026-12-31 2027-01-01",
   "days": {
     "2026-12-28": {
       "creative": true,
@@ -26,7 +26,8 @@
     },
     "2027-01-01": {
       "business": true,
-      "creative": true
+      "creative": true,
+      "chores": true
     }
   }
 }
